@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "document_id": "DOC026",
+  "document_title_hint": "purchase committee",
+  "source_category_hint": "excluded",
+  "source": {
+    "file_name": "DOC026_purchase-committee.pdf",
+    "file_path": "C:\\Users\\Jites\\.codex\\.chatgpt-projects\\g-p-6a7dea64816881918ca15608bbdc5ce8\\data\\raw\\excluded\\DOC026_purchase-committee.pdf",
+    "file_size_bytes": 268538,
+    "sha256": "74d7a8bd02dbb26c5f05019cc5df72d56c9327738cf1235e1581bff07a36cc1e"
+  },
+  "ingested_at": "2026-08-20T05:34:43.877119+00:00",
+  "pdf_metadata": {
+    "format": "PDF 1.7",
+    "producer": "PyPDF2"
+  },
+  "pdf_properties": {
+    "page_count": 1,
+    "is_encrypted": false
+  },
+  "classification": "text",
+  "ingestion_config": {
+    "enable_ocr": true,
+    "ocr_dpi": 250,
+    "ocr_language": "eng",
+    "ocr_page_segmentation_mode": 6,
+    "min_text_alnum": 40
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "extraction_method": "pymupdf",
+      "requires_ocr": false,
+      "raw_text": "                      PURCHASE COMMITTEE\n\nAs per the directives of the university, the Purchase Committee is constituted with the objective to ensure\na transparent, efficient, and accountable procurement process in accordance with university policies and\nstatutory norms.\n\n                   Sr.\n                        Name                   Designation\n                No.\n                 1     Dr. Bharat Chaudhari               Chairman\n                 2    Mr. Mangesh Latpate              Member\n                 3     Dr. Praveenkumar Vaidya           Member\n                 4    Mr. Anand Chopade               Member\n                 5    Mr. Rhishikesh Shrikhande          Member\n                 6    Mr. Yogesh Duse                 Member\n                 7    Mr. Amit Srivastava               Member\n                 8    Mr. Darshan Nayak               Member\n                 9    Ms. Kalpana Bhosale           Member Secretary\n\nThe period of the committee will be till 30th June 2027 or till next revision whichever is earlier.\nThe Committee shall meet at least once every semester or as and when required, based on purchase requests\nor urgency of requirement.\nThe Committee is responsible for:\n1.  Formulate and periodically review the University’s Purchase & Procurement Policy to ensure alignment\n   with MIT-WPU’s objectives and applicable regulatory norms.\n2. Review and validate high-value procurement proposals exceeding the delegated authority limits defined\n    in the Purchase Policy.\n3.  Evaluate  quotations/tenders beyond  the  policy-defined  limits, ensuring alignment with  quality\n   benchmarks, competitive pricing, and regulatory compliance.\n4.  Ensure that all purchases adhere to MIT-WPU’s procurement guidelines and regulatory frameworks.\n5.  Conduct periodic audits of procurement activities and submit an annual report to the Office of Registrar\n    at the end of the Academic Year.\n6.  Maintain transparency, fairness, and integrity throughout the procurement process.\n\n\n\n\n                                                                                               Registrar\n                                                             MIT-WPU",
+      "cleaned_text": "PURCHASE COMMITTEE\n\nAs per the directives of the university, the Purchase Committee is constituted with the objective to ensure\na transparent, efficient, and accountable procurement process in accordance with university policies and\nstatutory norms.\n\n Sr.\n Name Designation\n No.\n 1 Dr. Bharat Chaudhari Chairman\n 2 Mr. Mangesh Latpate Member\n 3 Dr. Praveenkumar Vaidya Member\n 4 Mr. Anand Chopade Member\n 5 Mr. Rhishikesh Shrikhande Member\n 6 Mr. Yogesh Duse Member\n 7 Mr. Amit Srivastava Member\n 8 Mr. Darshan Nayak Member\n 9 Ms. Kalpana Bhosale Member Secretary\n\nThe period of the committee will be till 30th June 2027 or till next revision whichever is earlier.\nThe Committee shall meet at least once every semester or as and when required, based on purchase requests\nor urgency of requirement.\nThe Committee is responsible for:\n1. Formulate and periodically review the University’s Purchase & Procurement Policy to ensure alignment\n with MIT-WPU’s objectives and applicable regulatory norms.\n2. Review and validate high-value procurement proposals exceeding the delegated authority limits defined\n in the Purchase Policy.\n3. Evaluate quotations/tenders beyond the policy-defined limits, ensuring alignment with quality\n benchmarks, competitive pricing, and regulatory compliance.\n4. Ensure that all purchases adhere to MIT-WPU’s procurement guidelines and regulatory frameworks.\n5. Conduct periodic audits of procurement activities and submit an annual report to the Office of Registrar\n at the end of the Academic Year.\n6. Maintain transparency, fairness, and integrity throughout the procurement process.\n\n Registrar\n MIT-WPU",
+      "text_characters": 2191,
+      "image_count": 2,
+      "page_size_points": {
+        "width": 594.96,
+        "height": 842.04
+      },
+      "warnings": []
+    }
+  ]
+}

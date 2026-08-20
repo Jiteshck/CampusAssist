@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "document_id": "DOC005",
+  "document_title_hint": "Examination Instructions",
+  "source_category_hint": "examination",
+  "source": {
+    "file_name": "DOC005_Examination Instructions.pdf",
+    "file_path": "C:\\Users\\Jites\\.codex\\.chatgpt-projects\\g-p-6a7dea64816881918ca15608bbdc5ce8\\data\\raw\\examination\\DOC005_Examination Instructions.pdf",
+    "file_size_bytes": 331502,
+    "sha256": "f7ccb85029cda349dfe99810798ed8a54aa7740bc4356d4e48f161e0ac7383a3"
+  },
+  "ingested_at": "2026-08-20T05:06:33.175771+00:00",
+  "pdf_metadata": {
+    "format": "PDF 1.7",
+    "title": "MIT-WPU_ Ordinances _ Academics Policies",
+    "author": "Jitesh choudhary",
+    "producer": "Microsoft: Print To PDF",
+    "creationDate": "D:20260819214757+05'30'",
+    "modDate": "D:20260819214757+05'30'"
+  },
+  "pdf_properties": {
+    "page_count": 4,
+    "is_encrypted": false
+  },
+  "classification": "scanned",
+  "ingestion_config": {
+    "enable_ocr": true,
+    "ocr_dpi": 250,
+    "ocr_language": "eng",
+    "ocr_page_segmentation_mode": 6,
+    "min_text_alnum": 40
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "extraction_method": "tesseract_ocr",
+      "requires_ocr": true,
+      "raw_text": "8/19126, 9:47 PM MIT-WPU: Ordinances | Academics Policies\nExamination Instructions:\nTerm End Examination Instructions for Candidates to be\nfollowed while in the examination hall are as below:\n\nMake sure that you are not in possession of\nany objectionable material such as books,\nnotebooks, smart watches, electronic\ngadgets, scribbled notes, mobile, written chit,\nwhich may tempt you to copy or use as a\nreminder. Read the instructions given in the\nanswer book and question paper carefully\nbefore attempting the examination.\n\nPlease do not take away with you answer\nbook or supplement- either used or blank\nwhile leaving the Examination Hall.\n\nPlease do not speak or communicate in any\nway with any other candidate in the\nexamination hall while the examination is\ngoing on.\n",
+      "cleaned_text": "8/19126, 9:47 PM MIT-WPU: Ordinances | Academics Policies\nExamination Instructions:\nTerm End Examination Instructions for Candidates to be\nfollowed while in the examination hall are as below:\n\nMake sure that you are not in possession of\nany objectionable material such as books,\nnotebooks, smart watches, electronic\ngadgets, scribbled notes, mobile, written chit,\nwhich may tempt you to copy or use as a\nreminder. Read the instructions given in the\nanswer book and question paper carefully\nbefore attempting the examination.\n\nPlease do not take away with you answer\nbook or supplement- either used or blank\nwhile leaving the Examination Hall.\n\nPlease do not speak or communicate in any\nway with any other candidate in the\nexamination hall while the examination is\ngoing on.",
+      "text_characters": 774,
+      "image_count": 0,
+      "page_size_points": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "warnings": []
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "tesseract_ocr",
+      "requires_ocr": true,
+      "raw_text": "8/19126, 9:47 PM MIT-WPU: Ordinances | Academics Policies\nPlease do not defy any instructions issued to\nyou by the Senior or the Junior Supervisor.\nAny specific instructions are given by the\nSenior Supervisor OR the Junior Supervisor\nat the time of examination in case of open\nbook or computer-based examination is to be\nfollowed.\n\nStudents are directed to behave politely and\nrespectfully when questioned by the\nSupervisor or Anti Cheating Squad or any\nother official.\n\nPlease do not carry the Mobile phone in\nExamination Hall. It is strictly prohibited even\nwhen switched off.\n\nPlease do not write on the body, clothes,\ndrawing equipment, bench, writing pad, OR\nanywhere other than Answer Sheet. Use one\nof the pages of the answer sheet for rough\nwork.\n",
+      "cleaned_text": "8/19126, 9:47 PM MIT-WPU: Ordinances | Academics Policies\nPlease do not defy any instructions issued to\nyou by the Senior or the Junior Supervisor.\nAny specific instructions are given by the\nSenior Supervisor OR the Junior Supervisor\nat the time of examination in case of open\nbook or computer-based examination is to be\nfollowed.\n\nStudents are directed to behave politely and\nrespectfully when questioned by the\nSupervisor or Anti Cheating Squad or any\nother official.\n\nPlease do not carry the Mobile phone in\nExamination Hall. It is strictly prohibited even\nwhen switched off.\n\nPlease do not write on the body, clothes,\ndrawing equipment, bench, writing pad, OR\nanywhere other than Answer Sheet. Use one\nof the pages of the answer sheet for rough\nwork.",
+      "text_characters": 755,
+      "image_count": 0,
+      "page_size_points": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "warnings": []
+    },
+    {
+      "page_number": 3,
+      "extraction_method": "tesseract_ocr",
+      "requires_ocr": true,
+      "raw_text": "8/19/26, 9:47 PM MIT-WPU: Ordinances | Academics Policies\n\nPlease do not write anything on question\n\npaper except tick mark on question number\n\nfor your reminder of having attempted the\n\nquestion. In case of multiple choice questions\n\nDO NOT mark the selected choice.\n\nPlease do not leave the examination hall\n\nwithout handing over the answer sheet to\n\njunior supervisor and without permission of\n\nthe junior supervisor.\n\nAfter the end of examination do not leave\n\nexamination hall unless announced by junior\n\nsupervisor.\n\nPlease do not write your name, roll number of\n\nany identity inside answer book except the\n\nplace provided on the front cover.\nMalpractices during the examination will lead to the punishment as\nper the rules up to Suspension / Rustification from the program with\nno claim on fees refund. Any affray or mass copying could lead to\n",
+      "cleaned_text": "8/19/26, 9:47 PM MIT-WPU: Ordinances | Academics Policies\n\nPlease do not write anything on question\n\npaper except tick mark on question number\n\nfor your reminder of having attempted the\n\nquestion. In case of multiple choice questions\n\nDO NOT mark the selected choice.\n\nPlease do not leave the examination hall\n\nwithout handing over the answer sheet to\n\njunior supervisor and without permission of\n\nthe junior supervisor.\n\nAfter the end of examination do not leave\n\nexamination hall unless announced by junior\n\nsupervisor.\n\nPlease do not write your name, roll number of\n\nany identity inside answer book except the\n\nplace provided on the front cover.\nMalpractices during the examination will lead to the punishment as\nper the rules up to Suspension / Rustification from the program with\nno claim on fees refund. Any affray or mass copying could lead to",
+      "text_characters": 851,
+      "image_count": 0,
+      "page_size_points": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "warnings": []
+    },
+    {
+      "page_number": 4,
+      "extraction_method": "tesseract_ocr",
+      "requires_ocr": true,
+      "raw_text": "8/19/26, 9:47 PM MIT-WPU: Ordinances | Academics Policies\nregistration of Police Complaint against the individual causing a\ndisturbance.\n\nhttps://mitwpu.edu.in/academics/ordinances Al4\n",
+      "cleaned_text": "8/19/26, 9:47 PM MIT-WPU: Ordinances | Academics Policies\nregistration of Police Complaint against the individual causing a\ndisturbance.\n\nhttps://mitwpu.edu.in/academics/ordinances Al4",
+      "text_characters": 185,
+      "image_count": 0,
+      "page_size_points": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "warnings": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "document_id": "DOC025",
+  "document_title_hint": "website committee",
+  "source_category_hint": "excluded",
+  "source": {
+    "file_name": "DOC025_website-committee.pdf",
+    "file_path": "C:\\Users\\Jites\\.codex\\.chatgpt-projects\\g-p-6a7dea64816881918ca15608bbdc5ce8\\data\\raw\\excluded\\DOC025_website-committee.pdf",
+    "file_size_bytes": 266768,
+    "sha256": "5ea3b320cc87566129df4b1aa23b9f04ef926620e8542792e3efc4731a82b3a2"
+  },
+  "ingested_at": "2026-08-20T05:34:43.819581+00:00",
+  "pdf_metadata": {
+    "format": "PDF 1.7",
+    "producer": "PyPDF2"
+  },
+  "pdf_properties": {
+    "page_count": 1,
+    "is_encrypted": false
+  },
+  "classification": "text",
+  "ingestion_config": {
+    "enable_ocr": true,
+    "ocr_dpi": 250,
+    "ocr_language": "eng",
+    "ocr_page_segmentation_mode": 6,
+    "min_text_alnum": 40
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "extraction_method": "pymupdf",
+      "requires_ocr": false,
+      "raw_text": "                     WEBSITE COMMITTEE\n\nAs per the directives of the university, the Website Committee is constituted with the objective to\nensure that MIT-WPU’s official website consistently reflects accurate, updated, and user-centric\ncontent, while adhering to institutional branding and regulatory compliance.\n\n                    Sr.\n                        Name               Designation\n                No.\n                 1    Dr. C. H. Patil                 Chairman\n                 2    Dr. Bhavana Tiple            Member\n                 3    Dr. Prasad Purnaye            Member\n                 4    Ms. Diksha Bedekar           Member\n                 5    Mr. Gopal Wamane           Member\n                 6    Dr. Rahul Dandage            Member\n                 7    Ms. Geetika Parmar           Member\n                 8    Mr. Pravin Raut              Member\n                 9    Mr. Haranath Ghosh       Member Secretary\n\n\nThe period of the committee will be till 30th June 2027 or till the next revision whichever is earlier.\n\n\n\n\n\n                                                                                        Registrar\n                                                        MIT-WPU",
+      "cleaned_text": "WEBSITE COMMITTEE\n\nAs per the directives of the university, the Website Committee is constituted with the objective to\nensure that MIT-WPU’s official website consistently reflects accurate, updated, and user-centric\ncontent, while adhering to institutional branding and regulatory compliance.\n\n Sr.\n Name Designation\n No.\n 1 Dr. C. H. Patil Chairman\n 2 Dr. Bhavana Tiple Member\n 3 Dr. Prasad Purnaye Member\n 4 Ms. Diksha Bedekar Member\n 5 Mr. Gopal Wamane Member\n 6 Dr. Rahul Dandage Member\n 7 Ms. Geetika Parmar Member\n 8 Mr. Pravin Raut Member\n 9 Mr. Haranath Ghosh Member Secretary\n\nThe period of the committee will be till 30th June 2027 or till the next revision whichever is earlier.\n\n Registrar\n MIT-WPU",
+      "text_characters": 1218,
+      "image_count": 2,
+      "page_size_points": {
+        "width": 594.96,
+        "height": 842.04
+      },
+      "warnings": []
+    }
+  ]
+}

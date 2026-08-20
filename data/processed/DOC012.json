@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "document_id": "DOC012",
+  "document_title_hint": "Students Grievance Redressal Committee",
+  "source_category_hint": "grievance",
+  "source": {
+    "file_name": "DOC012_Students Grievance Redressal Committee.pdf",
+    "file_path": "C:\\Users\\Jites\\.codex\\.chatgpt-projects\\g-p-6a7dea64816881918ca15608bbdc5ce8\\data\\raw\\grievance\\DOC012_Students Grievance Redressal Committee.pdf",
+    "file_size_bytes": 281308,
+    "sha256": "694c20f1c2cff77524b41253d8f1dd6aa17286c7fbee3aa93df83d10539bba5d"
+  },
+  "ingested_at": "2026-08-20T05:34:43.964267+00:00",
+  "pdf_metadata": {
+    "format": "PDF 1.4",
+    "title": "MIT-WPU: Students Grievance Redressal Committee (SGRC)",
+    "creator": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+    "producer": "Skia/PDF m151",
+    "creationDate": "D:20260819172244+00'00'",
+    "modDate": "D:20260819172244+00'00'"
+  },
+  "pdf_properties": {
+    "page_count": 3,
+    "is_encrypted": false
+  },
+  "classification": "text",
+  "ingestion_config": {
+    "enable_ocr": true,
+    "ocr_dpi": 250,
+    "ocr_language": "eng",
+    "ocr_page_segmentation_mode": 6,
+    "min_text_alnum": 40
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "extraction_method": "pymupdf",
+      "requires_ocr": false,
+      "raw_text": "Students Grievance Redressal Committee\n(SGRC)\n\n\n\nAs per the University Grants Commission (Redressal of Grievances of Students)\nRegulations, 2023, Students Grievance Redressal Committee (SGRC) of the University\nhas been constituted. The SRGC aims to look into the grievances as defined in\nUniversity Grants Commission (Redressal of Grievances of Students) Regulations, 2023\nand redress it as per requirement. Students can reach out to SGRC with their grievances\nthrough an online grievance form.\n\n\n\n   Sr. No.     Name                                 Designation                      Email\n\n\n   1                Dr. Bharat Chaudhari                        Chairman                                        All the Students of MIT-WPU can\n\n                                                                                                          email at grc@mitwpu.edu.in for\n   2                Dr. Aparna Pathak                       Member                             any complaint and/or suggestion.\n\n\n   3                Dr. Anil Hiwale                          Member\n\n\n   4                Dr. Vinod Jadhav                        Member\n\n\n   5                Prof. Abhijeet Dhere                      Member Secretary\n\n\n   6             Ms. Akshita Saxena                            Student as a Special Invitee\n\n\n\n\n\nPROCEDURE FOR REDRESSAL OF GRIEVANCES\nBY STUDENT GRIEVANCE REDRESSAL\nCOMMITTEE AND OMBUDSPERSON:",
+      "cleaned_text": "Students Grievance Redressal Committee\n(SGRC)\n\nAs per the University Grants Commission (Redressal of Grievances of Students)\nRegulations, 2023, Students Grievance Redressal Committee (SGRC) of the University\nhas been constituted. The SRGC aims to look into the grievances as defined in\nUniversity Grants Commission (Redressal of Grievances of Students) Regulations, 2023\nand redress it as per requirement. Students can reach out to SGRC with their grievances\nthrough an online grievance form.\n\n Sr. No. Name Designation Email\n\n 1 Dr. Bharat Chaudhari Chairman All the Students of MIT-WPU can\n\n email at grc@mitwpu.edu.in for\n 2 Dr. Aparna Pathak Member any complaint and/or suggestion.\n\n 3 Dr. Anil Hiwale Member\n\n 4 Dr. Vinod Jadhav Member\n\n 5 Prof. Abhijeet Dhere Member Secretary\n\n 6 Ms. Akshita Saxena Student as a Special Invitee\n\nPROCEDURE FOR REDRESSAL OF GRIEVANCES\nBY STUDENT GRIEVANCE REDRESSAL\nCOMMITTEE AND OMBUDSPERSON:",
+      "text_characters": 1416,
+      "image_count": 2,
+      "page_size_points": {
+        "width": 841.92,
+        "height": 1191.12
+      },
+      "warnings": []
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "pymupdf",
+      "requires_ocr": false,
+      "raw_text": "   On receipt of an online complaint, the institution shall refer the complaint to the\n    appropriate Students’ Grievance Redressal Committee, along with its comments\n     within 15 days of receipt of complaint on the online portal.\n\n   The Students’ Grievance Redressal Committee, as the case may be, shall fix a date\n     for hearing the complaint which shall be communicated to the institution and the\n    aggrieved student.\n\n   An aggrieved student may appear either in person or authorize a representative to\n    present the case.\n\n    Grievances not resolved by the Students’ Grievance Redressal Committee within\n    the time period provided in these regulations may be referred to the Ombudsperson\n    by the university.\n\n     Institutions shall extend co-operation to the Ombudsperson or the Student\n    Grievance Redressal Committee(s), in early redressal of grievances.\n\n   The Ombudsperson shall, after giving reasonable opportunities of being heard to the\n     parties concerned, on the conclusion of proceedings, pass such order, with reasons\n     thereof, as may be deemed fit to redress the grievance and provide such relief as\n   may be appropriate to the aggrieved student\n\n   The institution, as well as the aggrieved student, shall be provided with copies of the\n    order under the signature of the Ombudsperson.\n\n   The institution shall comply with the recommendations of the Ombudsperson.\n\n   The Ombudsperson may recommend appropriate action against the complainant,\n    where a complaint is found to be false or frivolous.\n\n\nSTEPS OF STUDENT GRIEVANCE REDRESSAL\nPROCESS:\n\n\n1. Students lodge their complaints : Students are required to fill the Online Student\nGrievance Form and submit the same. The grievances can also be raised by submitting\na hardcopy letter to the Chairperson of the Student Grievance Redressal Committee\n(SGRC)or to the University Authorities or by sending an email to grc@mitwpu.edu.in\nalong with the details.\n\n\n2. Verification of the Complaint : On receiving the complaint, the Chairperson of the\nStudent Grievance Redressal Committee (SGRC). will record and verify the complaint.\n\n\n3. Action Taken : After verification of the complaint, the SGRC acts upon the complaint\nand takes the measures necessary to resolve the issue.",
+      "cleaned_text": "On receipt of an online complaint, the institution shall refer the complaint to the\n appropriate Students’ Grievance Redressal Committee, along with its comments\n within 15 days of receipt of complaint on the online portal.\n\n The Students’ Grievance Redressal Committee, as the case may be, shall fix a date\n for hearing the complaint which shall be communicated to the institution and the\n aggrieved student.\n\n An aggrieved student may appear either in person or authorize a representative to\n present the case.\n\n Grievances not resolved by the Students’ Grievance Redressal Committee within\n the time period provided in these regulations may be referred to the Ombudsperson\n by the university.\n\n Institutions shall extend co-operation to the Ombudsperson or the Student\n Grievance Redressal Committee(s), in early redressal of grievances.\n\n The Ombudsperson shall, after giving reasonable opportunities of being heard to the\n parties concerned, on the conclusion of proceedings, pass such order, with reasons\n thereof, as may be deemed fit to redress the grievance and provide such relief as\n may be appropriate to the aggrieved student\n\n The institution, as well as the aggrieved student, shall be provided with copies of the\n order under the signature of the Ombudsperson.\n\n The institution shall comply with the recommendations of the Ombudsperson.\n\n The Ombudsperson may recommend appropriate action against the complainant,\n where a complaint is found to be false or frivolous.\n\nSTEPS OF STUDENT GRIEVANCE REDRESSAL\nPROCESS:\n\n1. Students lodge their complaints : Students are required to fill the Online Student\nGrievance Form and submit the same. The grievances can also be raised by submitting\na hardcopy letter to the Chairperson of the Student Grievance Redressal Committee\n(SGRC)or to the University Authorities or by sending an email to grc@mitwpu.edu.in\nalong with the details.\n\n2. Verification of the Complaint : On receiving the complaint, the Chairperson of the\nStudent Grievance Redressal Committee (SGRC). will record and verify the complaint.\n\n3. Action Taken : After verification of the complaint, the SGRC acts upon the complaint\nand takes the measures necessary to resolve the issue.",
+      "text_characters": 2274,
+      "image_count": 0,
+      "page_size_points": {
+        "width": 841.92,
+        "height": 1191.12
+      },
+      "warnings": []
+    },
+    {
+      "page_number": 3,
+      "extraction_method": "pymupdf",
+      "requires_ocr": false,
+      "raw_text": "4. Information to the complainant on the redressal of the Complaint : Once the\ncomplaint has been resolved, the student is informed about the outcome, and the\ncomplaint is considered closed.",
+      "cleaned_text": "4. Information to the complainant on the redressal of the Complaint : Once the\ncomplaint has been resolved, the student is informed about the outcome, and the\ncomplaint is considered closed.",
+      "text_characters": 190,
+      "image_count": 0,
+      "page_size_points": {
+        "width": 841.92,
+        "height": 1191.12
+      },
+      "warnings": []
+    }
+  ]
+}

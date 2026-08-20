@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "document_id": "DOC009",
+  "document_title_hint": "Examination Activity Schedule Except First Year",
+  "source_category_hint": "examination",
+  "source": {
+    "file_name": "DOC009_Examination Activity Schedule Except First Year.pdf",
+    "file_path": "C:\\Users\\Jites\\.codex\\.chatgpt-projects\\g-p-6a7dea64816881918ca15608bbdc5ce8\\data\\raw\\examination\\DOC009_Examination Activity Schedule Except First Year.pdf",
+    "file_size_bytes": 85462,
+    "sha256": "b7118aaaf71eaafb4504a4973b56b1928bc6c882eef011b9eebb02478c9f15b3"
+  },
+  "ingested_at": "2026-08-20T05:06:34.777416+00:00",
+  "pdf_metadata": {
+    "format": "PDF 1.4",
+    "producer": "iLovePDF",
+    "modDate": "D:20250726121129Z"
+  },
+  "pdf_properties": {
+    "page_count": 1,
+    "is_encrypted": false
+  },
+  "classification": "scanned",
+  "ingestion_config": {
+    "enable_ocr": true,
+    "ocr_dpi": 250,
+    "ocr_language": "eng",
+    "ocr_page_segmentation_mode": 6,
+    "min_text_alnum": 40
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "extraction_method": "tesseract_ocr",
+      "requires_ocr": true,
+      "raw_text": "FAY De. Vietwranath Kered\na | MIT WORLD PEACE\nMIT-WPYU | UNIVERSITY | rune\n1 poets yes THOOOALET, REEAAOL SOC RENN A PAT MAED\nDepartment of Examinations, MIT WPU\nExamination Activity Schedule for the Academic Year 2025-26 (Except First Year)\n[Academicinstructionduration___—=S~*~—~—S~S* CA Per Academic Calendar 2025-26 | 7Julas | 18-Nov-25 | SJan26 | o-May-26 |\nICCAYICA1Marksentey Window SSSC~—~—“—~sSC—‘“‘;~‘TSC“‘C;S;SC(«d fs | svn es | oe | 19-Feb-26\nMid Term Bxam(CCA2y ag Sep-25 | t0-0et-25 | 09-Mar-zs | 20-Mar-26 |\nILCAa Marks entry Window —=SS~S~S~SS~*dS~CConiving Conan Diva vacation | 06-Oct-25 | a8-Oet-25 | ak Manas | a7-Mar-a6 |\n[CCAa (Mid Term) Marks entry Window ——=SS~SSS*Sd CT Cnsiring Convocation/ Diva vacation | 06-Oct-25 | 18-Oct-25 | ax-Maraé | _a7-Mar-26\nescheat Pr eee nemnmeenel | betretcinmncin dry | tonovas | seaonas | eamras | emaras |\nCRS SENTRY | ceaenninar | weir [irs | ata | tw\n- [Hall Ticket Generation-Backlog &RegularExam —SSSSC—~dSSSSCSCSCSCSCSC—CSSCSCSCSCS «SC Nowa | gosNoweag | Mayne | a May |\n[Examination form Filling- Backlog courses (Only for students withbacklog) | —=—=S~S Saag | n0-Sepag | oraz | go-Mara\n[ExaminationConduction ss SSSCS*S*~*~‘~*~*dCSSCS*CA Per Academie Calendar | t9-Now-a5 | aa-Dec-25 | 14-May-a6 | a5-Jun-a6_|\npenitent Tene | ee | ss | an\nRe-valuation form filling declaration 15-Jan-26 26-Jan-26 25-Jun-25 §-JSul-26\nye\nDeputy Controller of Exarfiinations Deputy Controller of Examinations\nDiv-1 and 3 Ax om Div-2 and 4\nIo Ka]\n2635 why 20287 Som S2ON\nController of Examinations. // / 7 a\nMIT WPU ie TaN S\\\\ *\n\"{O7 MIT-WPU ) CI)\"\nLd a ttmeth 2a Gr} hed |\nC 38 2].\non Pune-38. FY\nEAS_Academic Year 2025-26 EAS Except FY Students 26-Jul-2025 be er srexake 1\nMaw\n",
+      "cleaned_text": "FAY De. Vietwranath Kered\na | MIT WORLD PEACE\nMIT-WPYU | UNIVERSITY | rune\n1 poets yes THOOOALET, REEAAOL SOC RENN A PAT MAED\nDepartment of Examinations, MIT WPU\nExamination Activity Schedule for the Academic Year 2025-26 (Except First Year)\n[Academicinstructionduration___—=S~*~—~—S~S* CA Per Academic Calendar 2025-26 | 7Julas | 18-Nov-25 | SJan26 | o-May-26 |\nICCAYICA1Marksentey Window SSSC~—~—“—~sSC—‘“‘;~‘TSC“‘C;S;SC(«d fs | svn es | oe | 19-Feb-26\nMid Term Bxam(CCA2y ag Sep-25 | t0-0et-25 | 09-Mar-zs | 20-Mar-26 |\nILCAa Marks entry Window —=SS~S~S~SS~*dS~CConiving Conan Diva vacation | 06-Oct-25 | a8-Oet-25 | ak Manas | a7-Mar-a6 |\n[CCAa (Mid Term) Marks entry Window ——=SS~SSS*Sd CT Cnsiring Convocation/ Diva vacation | 06-Oct-25 | 18-Oct-25 | ax-Maraé | _a7-Mar-26\nescheat Pr eee nemnmeenel | betretcinmncin dry | tonovas | seaonas | eamras | emaras |\nCRS SENTRY | ceaenninar | weir [irs | ata | tw\n- [Hall Ticket Generation-Backlog &RegularExam —SSSSC—~dSSSSCSCSCSCSCSC—CSSCSCSCSCS «SC Nowa | gosNoweag | Mayne | a May |\n[Examination form Filling- Backlog courses (Only for students withbacklog) | —=—=S~S Saag | n0-Sepag | oraz | go-Mara\n[ExaminationConduction ss SSSCS*S*~*~‘~*~*dCSSCS*CA Per Academie Calendar | t9-Now-a5 | aa-Dec-25 | 14-May-a6 | a5-Jun-a6_|\npenitent Tene | ee | ss | an\nRe-valuation form filling declaration 15-Jan-26 26-Jan-26 25-Jun-25 §-JSul-26\nye\nDeputy Controller of Exarfiinations Deputy Controller of Examinations\nDiv-1 and 3 Ax om Div-2 and 4\nIo Ka]\n2635 why 20287 Som S2ON\nController of Examinations. // / 7 a\nMIT WPU ie TaN S\\\\ *\n\"{O7 MIT-WPU ) CI)\"\nLd a ttmeth 2a Gr} hed |\nC 38 2].\non Pune-38. FY\nEAS_Academic Year 2025-26 EAS Except FY Students 26-Jul-2025 be er srexake 1\nMaw",
+      "text_characters": 1727,
+      "image_count": 23,
+      "page_size_points": {
+        "width": 841.68,
+        "height": 595.2
+      },
+      "warnings": []
+    }
+  ]
+}

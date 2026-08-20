@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "document_id": "DOC021",
+  "document_title_hint": "krc advicosry committee",
+  "source_category_hint": "library",
+  "source": {
+    "file_name": "DOC021_krc-advicosry-committee.pdf",
+    "file_path": "C:\\Users\\Jites\\.codex\\.chatgpt-projects\\g-p-6a7dea64816881918ca15608bbdc5ce8\\data\\raw\\library\\DOC021_krc-advicosry-committee.pdf",
+    "file_size_bytes": 267825,
+    "sha256": "6de112e3013a7c5688e93ef62a2b5d5cad7fa412ab278d20818ee83f15f59596"
+  },
+  "ingested_at": "2026-08-20T05:34:44.070085+00:00",
+  "pdf_metadata": {
+    "format": "PDF 1.7",
+    "producer": "PyPDF2"
+  },
+  "pdf_properties": {
+    "page_count": 1,
+    "is_encrypted": false
+  },
+  "classification": "text",
+  "ingestion_config": {
+    "enable_ocr": true,
+    "ocr_dpi": 250,
+    "ocr_language": "eng",
+    "ocr_page_segmentation_mode": 6,
+    "min_text_alnum": 40
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "extraction_method": "pymupdf",
+      "requires_ocr": false,
+      "raw_text": "                   KRC ADVISORY COMMITTEE\n\nAs per the directives of the university, the Knowledge Resource Centre (KRC) Advisory Committee is\nconstituted to oversee, guide, and strengthen the development, planning, and effective utilization of library\nresources in alignment with the academic and research objectives of MIT-WPU.\n\n\n             Sr. No.            Name                           Designation\n              1      Dr. R.M. Chitins                        Vice Chancellor - Chairman\n              2      Dr. Prasad Khandekar                CAO - Member\n              3     Mr. Ganesh B. Pokale                          Registrar - Member\n              4      Dr. Anjali Sane                            Member\n              5      Dr. Surbhi Razdan                         Member\n              6      Prof. Bharat Chaudhari                      Member\n              7      Dr. Anup Kale                            Member\n              8      Dr. Vishakha Pethkar                       Member\n              9      Dr. Pournima Inamdar                       Member\n             10     Dr. Ganesh Jadhav                         Member\n             11      Prof. Mandar Bapat                         Member\n             12      Prof. Girish Barpande                       Member\n             13      Prof. Bharati Dixit                         Member\n             14      Prof. Heramb Phadake                       Member\n             15     Dr. Rohini Pujari                          Member\n             16     Dr. Adwait Oak                           Member\n             17     Dr. Anand J. Kulkarni                       Member\n             18     Dr. Praveenkumar Vaidya                 Librarian - Member Secretary\n\nThe period of the committee will be till 30th June 2027 or till the next revision whichever is earlier.\n\nThe main objective of the committee is to support the KRC in becoming a dynamic academic and research\nsupport centre by ensuring availability, accessibility, and optimal utilization of learning resources, and to\nserve as a bridge between the academic community, the University Management, and the KRC.\n\n\n\n\n                                                                                               Registrar\n                                                             MIT-WPU",
+      "cleaned_text": "KRC ADVISORY COMMITTEE\n\nAs per the directives of the university, the Knowledge Resource Centre (KRC) Advisory Committee is\nconstituted to oversee, guide, and strengthen the development, planning, and effective utilization of library\nresources in alignment with the academic and research objectives of MIT-WPU.\n\n Sr. No. Name Designation\n 1 Dr. R.M. Chitins Vice Chancellor - Chairman\n 2 Dr. Prasad Khandekar CAO - Member\n 3 Mr. Ganesh B. Pokale Registrar - Member\n 4 Dr. Anjali Sane Member\n 5 Dr. Surbhi Razdan Member\n 6 Prof. Bharat Chaudhari Member\n 7 Dr. Anup Kale Member\n 8 Dr. Vishakha Pethkar Member\n 9 Dr. Pournima Inamdar Member\n 10 Dr. Ganesh Jadhav Member\n 11 Prof. Mandar Bapat Member\n 12 Prof. Girish Barpande Member\n 13 Prof. Bharati Dixit Member\n 14 Prof. Heramb Phadake Member\n 15 Dr. Rohini Pujari Member\n 16 Dr. Adwait Oak Member\n 17 Dr. Anand J. Kulkarni Member\n 18 Dr. Praveenkumar Vaidya Librarian - Member Secretary\n\nThe period of the committee will be till 30th June 2027 or till the next revision whichever is earlier.\n\nThe main objective of the committee is to support the KRC in becoming a dynamic academic and research\nsupport centre by ensuring availability, accessibility, and optimal utilization of learning resources, and to\nserve as a bridge between the academic community, the University Management, and the KRC.\n\n Registrar\n MIT-WPU",
+      "text_characters": 2311,
+      "image_count": 2,
+      "page_size_points": {
+        "width": 594.96,
+        "height": 842.04
+      },
+      "warnings": []
+    }
+  ]
+}

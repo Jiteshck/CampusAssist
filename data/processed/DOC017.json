@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "document_id": "DOC017",
+  "document_title_hint": "University Discipline Committee 2025",
+  "source_category_hint": "discipline",
+  "source": {
+    "file_name": "DOC017_University-Discipline-Committee-2025.pdf",
+    "file_path": "C:\\Users\\Jites\\.codex\\.chatgpt-projects\\g-p-6a7dea64816881918ca15608bbdc5ce8\\data\\raw\\discipline\\DOC017_University-Discipline-Committee-2025.pdf",
+    "file_size_bytes": 97543,
+    "sha256": "4a1aa26319b6eec6ff19b792a2b570d2e5a438ce4af6f444e312befa440b2eba"
+  },
+  "ingested_at": "2026-08-20T05:34:36.199767+00:00",
+  "pdf_metadata": {
+    "format": "PDF 1.7",
+    "producer": "iLovePDF",
+    "modDate": "D:20250811074239Z"
+  },
+  "pdf_properties": {
+    "page_count": 1,
+    "is_encrypted": false
+  },
+  "classification": "text",
+  "ingestion_config": {
+    "enable_ocr": true,
+    "ocr_dpi": 250,
+    "ocr_language": "eng",
+    "ocr_page_segmentation_mode": 6,
+    "min_text_alnum": 40
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "extraction_method": "pymupdf",
+      "requires_ocr": false,
+      "raw_text": "               UNIVERSITY DISCIPLINE COMMITTEE\n\nAs per Section 8 (3) of the First Ordinance of Dr. Vishwanath Karad MIT World Peace\nUniversity the University Discipline Committee is constituted as below:\n\n          Sr. No.            Name                       Designation\n              1       Dr. Hitesh Joshi                         Chairman\n              2       Dr. Surendra Barhatte                   Co-Chairperson\n            3       Dr. Shraddha Kokane                  Member\n            4      Mr. R. Dakshnamurthy                 Member\n            5       Dr. Swati Bankar                     Member\n            6      Mr. Vilas Kathure                    Member\n            7       Dr. Ashwani Pant                Member - Secretary\n\nThe period of the committee will be till 30th June 2027 or till the next revision whichever is earlier.\n\nAll the employees and students of MIT-WPU can contact the Chairperson or any member of the\nUniversity Discipline Committee at: udc@mitwpu.edu.in for any complaint and /or suggestion.\n\n\n\n\n\n                                                                                        Registrar\n                                                        MIT-WPU",
+      "cleaned_text": "UNIVERSITY DISCIPLINE COMMITTEE\n\nAs per Section 8 (3) of the First Ordinance of Dr. Vishwanath Karad MIT World Peace\nUniversity the University Discipline Committee is constituted as below:\n\n Sr. No. Name Designation\n 1 Dr. Hitesh Joshi Chairman\n 2 Dr. Surendra Barhatte Co-Chairperson\n 3 Dr. Shraddha Kokane Member\n 4 Mr. R. Dakshnamurthy Member\n 5 Dr. Swati Bankar Member\n 6 Mr. Vilas Kathure Member\n 7 Dr. Ashwani Pant Member - Secretary\n\nThe period of the committee will be till 30th June 2027 or till the next revision whichever is earlier.\n\nAll the employees and students of MIT-WPU can contact the Chairperson or any member of the\nUniversity Discipline Committee at: udc@mitwpu.edu.in for any complaint and /or suggestion.\n\n Registrar\n MIT-WPU",
+      "text_characters": 1202,
+      "image_count": 2,
+      "page_size_points": {
+        "width": 594.96,
+        "height": 842.04
+      },
+      "warnings": []
+    }
+  ]
+}

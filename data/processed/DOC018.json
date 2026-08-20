@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "document_id": "DOC018",
+  "document_title_hint": "Student Query Resolution Framework",
+  "source_category_hint": "ssw_student_services",
+  "source": {
+    "file_name": "DOC018_Student-Query-Resolution-Framework.pdf",
+    "file_path": "C:\\Users\\Jites\\.codex\\.chatgpt-projects\\g-p-6a7dea64816881918ca15608bbdc5ce8\\data\\raw\\ssw_student_services\\DOC018_Student-Query-Resolution-Framework.pdf",
+    "file_size_bytes": 714623,
+    "sha256": "c92a7e450ed8e4ddbd65c6559b4f861d202e41dbb5af18a9a904b4aa5945fc13"
+  },
+  "ingested_at": "2026-08-20T05:34:45.721347+00:00",
+  "pdf_metadata": {
+    "format": "PDF 1.5",
+    "author": "Archana",
+    "creator": "Microsoft® Word 2013",
+    "producer": "Microsoft® Word 2013",
+    "creationDate": "D:20240912151906+05'30'",
+    "modDate": "D:20240912151906+05'30'"
+  },
+  "pdf_properties": {
+    "page_count": 2,
+    "is_encrypted": false
+  },
+  "classification": "text",
+  "ingestion_config": {
+    "enable_ocr": true,
+    "ocr_dpi": 250,
+    "ocr_language": "eng",
+    "ocr_page_segmentation_mode": 6,
+    "min_text_alnum": 40
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "extraction_method": "pymupdf",
+      "requires_ocr": false,
+      "raw_text": "                         Guidelines for Addressing Student Queries and\n                                               Issues\n\nMIT-WPU/Registrar/320108/11/2024                                                        Date: 12th Sept 2024\n\nDear Students,\n\nWe are pleased to inform you about the comprehensive support system at MIT-WPU designed to\neffectively address your queries, issues, and grievances. To ensure that your concerns are managed\nefficiently, please follow the established escalation matrix and adhere to the university’s guidelines\nand ordinances.\n\n\nStudents are advised to follow below steps:\n\nStep 1. Refer University Policies\n\nRead and refer University documents such as Student Manual, Examination Ordinance and Academic\nOrdinance to seek clarity about University Policy and guidelines.\n\nStep 2. Refer University Circular and Notification from time to time\n\nStay informed about University circulars and notices received via your official email, ERP, notice boards\nand the University Website.\n\nYour awareness, adherence, and acceptance of these processes and guidelines are essential and\nbinding for the timely resolution of any concerns or issues.\n\nStep 3: Interacting with respective Mentor\n\nStudents should first meet with their assigned mentor to address both academic and non-academic\nissues. The mentor will provide guidance based on university policies and will address the issue. If the\nissue remains unresolved, the mentor will direct the student on the appropriate next steps for\nescalation.\n\nStep 4: Escalation Flow Chart:\n\n\n\n\n\n         MIT-WPU, Kothrud, Pune                                                                   Page 1 of 2",
+      "cleaned_text": "Guidelines for Addressing Student Queries and\n Issues\n\nMIT-WPU/Registrar/320108/11/2024 Date: 12th Sept 2024\n\nDear Students,\n\nWe are pleased to inform you about the comprehensive support system at MIT-WPU designed to\neffectively address your queries, issues, and grievances. To ensure that your concerns are managed\nefficiently, please follow the established escalation matrix and adhere to the university’s guidelines\nand ordinances.\n\nStudents are advised to follow below steps:\n\nStep 1. Refer University Policies\n\nRead and refer University documents such as Student Manual, Examination Ordinance and Academic\nOrdinance to seek clarity about University Policy and guidelines.\n\nStep 2. Refer University Circular and Notification from time to time\n\nStay informed about University circulars and notices received via your official email, ERP, notice boards\nand the University Website.\n\nYour awareness, adherence, and acceptance of these processes and guidelines are essential and\nbinding for the timely resolution of any concerns or issues.\n\nStep 3: Interacting with respective Mentor\n\nStudents should first meet with their assigned mentor to address both academic and non-academic\nissues. The mentor will provide guidance based on university policies and will address the issue. If the\nissue remains unresolved, the mentor will direct the student on the appropriate next steps for\nescalation.\n\nStep 4: Escalation Flow Chart:\n\n MIT-WPU, Kothrud, Pune Page 1 of 2",
+      "text_characters": 1664,
+      "image_count": 2,
+      "page_size_points": {
+        "width": 594.96,
+        "height": 842.04
+      },
+      "warnings": []
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "pymupdf",
+      "requires_ocr": false,
+      "raw_text": "Note for Mentors\n\n1. Mentors are required to address student queries in accordance with the university’s published and\napproved policies, guidelines, and ordinances, ensuring that all responses align with the official\nstandards and procedures of MIT-WPU.\n\n2. If the query does not fit within standard guidelines, mentors should guide the student on how to\nescalate the matter according to the prescribed flow.\n\n3. If any query, whether academic or non-academic, remains unresolved after following the escalation\nprocess, it will be forwarded to the Registrar’s Office or, if necessary, to the Vice Chancellor’s office for\nfurther resolution.\n\n4. Written documentation, including appropriate remarks from the last consulted authority in the\nescalation matrix, is required for any query or issue to be considered and escalated further to University\nAuthorities. Verbal communication alone will not be accepted.\n\n5. Each concern/query/issue must be registered individually for effective resolution.\n\n\nNote for Students\n\n1. Ensure that you fully exhaust the escalation matrix before reaching out to University Authorities.\nThis will help ensure that your concerns are addressed through the proper channels and in a timely\nmanner. Failing to follow the mentioned escalation matrix will be considered a violation of university\nrules and regulations and may be regarded as misconduct.\n\n2. Support and Guidance: For any additional support or guidance students shall first reach out to the\nDr. Hitesh Joshi (Director - Student Affairs) at the Maitreyi Building. Based on the requirement Dr. Hitesh\nJoshi will seek involvement of Student Council.\n\n\nStudent’s Grievance Redressal Committee (SGRC):\n\nIn adherence to UGC guidelines, MIT-WPU provides a robust mechanism through the Student’s\nGrievance Redressal Committee (SGRC) to address specific types of grievances. Students can register\ngrievances that fall under the following categories through the SGRC link provided on the University\nWebsite https://mitwpu.edu.in/academics/student-grievance or on email grc@mitwpu.edu.in.\n\nAs per UGC guidelines, grievances may include complaints related to:\n\n1. Unfair treatment.\n\n2. Harassment or victimization.\n\n3. Discrimination based on caste, gender, or disability.\n\n4. Withholding or refusal to return any document.\n\nFor all other complaints, follow the appropriate escalation matrix.\n\n\nBest regards,\n\n\n\n\n\nRegistrar,\nMIT-WPU\n\n\n\n         MIT-WPU, Kothrud, Pune                                                                   Page 2 of 2",
+      "cleaned_text": "Note for Mentors\n\n1. Mentors are required to address student queries in accordance with the university’s published and\napproved policies, guidelines, and ordinances, ensuring that all responses align with the official\nstandards and procedures of MIT-WPU.\n\n2. If the query does not fit within standard guidelines, mentors should guide the student on how to\nescalate the matter according to the prescribed flow.\n\n3. If any query, whether academic or non-academic, remains unresolved after following the escalation\nprocess, it will be forwarded to the Registrar’s Office or, if necessary, to the Vice Chancellor’s office for\nfurther resolution.\n\n4. Written documentation, including appropriate remarks from the last consulted authority in the\nescalation matrix, is required for any query or issue to be considered and escalated further to University\nAuthorities. Verbal communication alone will not be accepted.\n\n5. Each concern/query/issue must be registered individually for effective resolution.\n\nNote for Students\n\n1. Ensure that you fully exhaust the escalation matrix before reaching out to University Authorities.\nThis will help ensure that your concerns are addressed through the proper channels and in a timely\nmanner. Failing to follow the mentioned escalation matrix will be considered a violation of university\nrules and regulations and may be regarded as misconduct.\n\n2. Support and Guidance: For any additional support or guidance students shall first reach out to the\nDr. Hitesh Joshi (Director - Student Affairs) at the Maitreyi Building. Based on the requirement Dr. Hitesh\nJoshi will seek involvement of Student Council.\n\nStudent’s Grievance Redressal Committee (SGRC):\n\nIn adherence to UGC guidelines, MIT-WPU provides a robust mechanism through the Student’s\nGrievance Redressal Committee (SGRC) to address specific types of grievances. Students can register\ngrievances that fall under the following categories through the SGRC link provided on the University\nWebsite https://mitwpu.edu.in/academics/student-grievance or on email grc@mitwpu.edu.in.\n\nAs per UGC guidelines, grievances may include complaints related to:\n\n1. Unfair treatment.\n\n2. Harassment or victimization.\n\n3. Discrimination based on caste, gender, or disability.\n\n4. Withholding or refusal to return any document.\n\nFor all other complaints, follow the appropriate escalation matrix.\n\nBest regards,\n\nRegistrar,\nMIT-WPU\n\n MIT-WPU, Kothrud, Pune Page 2 of 2",
+      "text_characters": 2523,
+      "image_count": 1,
+      "page_size_points": {
+        "width": 594.96,
+        "height": 842.04
+      },
+      "warnings": []
+    }
+  ]
+}

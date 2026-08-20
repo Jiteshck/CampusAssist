@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "document_id": "DOC023",
+  "document_title_hint": "Board Of University Teaching And Research",
+  "source_category_hint": "excluded",
+  "source": {
+    "file_name": "DOC023_Board-Of-University-Teaching-And-Research.pdf",
+    "file_path": "C:\\Users\\Jites\\.codex\\.chatgpt-projects\\g-p-6a7dea64816881918ca15608bbdc5ce8\\data\\raw\\excluded\\DOC023_Board-Of-University-Teaching-And-Research.pdf",
+    "file_size_bytes": 266626,
+    "sha256": "e8a906d798405a9bdae34a528c2261aa0259fbdfc46debe058ac8eb1eab48c06"
+  },
+  "ingested_at": "2026-08-20T05:34:43.700248+00:00",
+  "pdf_metadata": {
+    "format": "PDF 1.7",
+    "producer": "PyPDF2"
+  },
+  "pdf_properties": {
+    "page_count": 1,
+    "is_encrypted": false
+  },
+  "classification": "text",
+  "ingestion_config": {
+    "enable_ocr": true,
+    "ocr_dpi": 250,
+    "ocr_language": "eng",
+    "ocr_page_segmentation_mode": 6,
+    "min_text_alnum": 40
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "extraction_method": "pymupdf",
+      "requires_ocr": false,
+      "raw_text": "            BOARD OF UNIVERSITY TEACHING AND RESEARCH\n\nAs per Section 27 of MIT-WPU Statutes, the Board of University Teaching and Research is constituted to\ncontrol, regulate and coordinate teaching, training and research activities across the university. It also plays\na key role in promoting industry-university interactions and aligning academic initiatives with research and\nprofessional development goals.\n\n            Sr. No.                    Name                              Designation\n                     Dr. R M Chitnis\n            1                                                               Chairman\n                     (Vice Chancellor, MIT-WPU)\n            2      Dr. Milind Pande                                                Special Invitee\n\n            3      Dr. Prasad Khandekar                                            Special Invitee\n\n                     Dr. Siddharth Chakrabarti\n            4                                                       Member\n                    (Deans of the Faculties)\n                     Dr. Deependra Sharma\n            5                                                       Member\n                    (Deans of the Faculties)\n                     Dr. Urvashi Makkar\n            6                                                       Member\n                    (Deans of the Faculties)\n                     Dr. Anjali Sane\n            7                                                       Member\n                    (Deans of the Faculties)\n                     Dr. Ashwin Kuchekar\n            8                                                       Member\n                    (Deans of the Faculties)\n                     Dr. Santosh Aghav\n            9                                                       Member\n                    (Deans of the Faculties)\n                     Dr. Suman Devadula\n            10                                                       Member\n                    (Deans of the Faculties)\n                     Dr. Anup Kale\n            11                                                       Member\n                   (One Professor other than HoD, nominated by the VC)\n                     Dr. Bharat Chaudhari\n            12                                                       Member\n                   (Dean - Research)\n                     Dr. Ganesh Kakandikar\n            13                                                       Member\n                   (Dean - Innovation, Start-ups & Collaborations)\n               Mr Ganesh B. Pokale\n            14                                                   Member Secretary\n                        (Registrar, MIT-WPU)\n\n\n\n\n\n                                                                                                        Registrar\n                                                                   MIT-WPU",
+      "cleaned_text": "BOARD OF UNIVERSITY TEACHING AND RESEARCH\n\nAs per Section 27 of MIT-WPU Statutes, the Board of University Teaching and Research is constituted to\ncontrol, regulate and coordinate teaching, training and research activities across the university. It also plays\na key role in promoting industry-university interactions and aligning academic initiatives with research and\nprofessional development goals.\n\n Sr. No. Name Designation\n Dr. R M Chitnis\n 1 Chairman\n (Vice Chancellor, MIT-WPU)\n 2 Dr. Milind Pande Special Invitee\n\n 3 Dr. Prasad Khandekar Special Invitee\n\n Dr. Siddharth Chakrabarti\n 4 Member\n (Deans of the Faculties)\n Dr. Deependra Sharma\n 5 Member\n (Deans of the Faculties)\n Dr. Urvashi Makkar\n 6 Member\n (Deans of the Faculties)\n Dr. Anjali Sane\n 7 Member\n (Deans of the Faculties)\n Dr. Ashwin Kuchekar\n 8 Member\n (Deans of the Faculties)\n Dr. Santosh Aghav\n 9 Member\n (Deans of the Faculties)\n Dr. Suman Devadula\n 10 Member\n (Deans of the Faculties)\n Dr. Anup Kale\n 11 Member\n (One Professor other than HoD, nominated by the VC)\n Dr. Bharat Chaudhari\n 12 Member\n (Dean - Research)\n Dr. Ganesh Kakandikar\n 13 Member\n (Dean - Innovation, Start-ups & Collaborations)\n Mr Ganesh B. Pokale\n 14 Member Secretary\n (Registrar, MIT-WPU)\n\n Registrar\n MIT-WPU",
+      "text_characters": 2873,
+      "image_count": 2,
+      "page_size_points": {
+        "width": 594.96,
+        "height": 842.04
+      },
+      "warnings": []
+    }
+  ]
+}

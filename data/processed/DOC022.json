@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "document_id": "DOC022",
+  "document_title_hint": "Admission committee",
+  "source_category_hint": "excluded",
+  "source": {
+    "file_name": "DOC022_Admission-committee.pdf",
+    "file_path": "C:\\Users\\Jites\\.codex\\.chatgpt-projects\\g-p-6a7dea64816881918ca15608bbdc5ce8\\data\\raw\\excluded\\DOC022_Admission-committee.pdf",
+    "file_size_bytes": 266468,
+    "sha256": "e333b8db997cf3ccab4d60bced55fad4740415c6ef58d4d27577ef9d17319794"
+  },
+  "ingested_at": "2026-08-20T05:34:43.647389+00:00",
+  "pdf_metadata": {
+    "format": "PDF 1.7",
+    "producer": "iLovePDF",
+    "modDate": "D:20260226091231Z"
+  },
+  "pdf_properties": {
+    "page_count": 1,
+    "is_encrypted": false
+  },
+  "classification": "text",
+  "ingestion_config": {
+    "enable_ocr": true,
+    "ocr_dpi": 250,
+    "ocr_language": "eng",
+    "ocr_page_segmentation_mode": 6,
+    "min_text_alnum": 40
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "extraction_method": "pymupdf",
+      "requires_ocr": false,
+      "raw_text": "                       ADMISSION COMMITTEE\n\nAs per the directives of the university, the Admission Committee is constituted with the objective to ensure\na transparent, efficient, and merit-based admission process across all academic programs in accordance\nwith the norms laid down by regulatory authorities and university policies.\n\nThe constitution of the Admission Committee is as follows:\n\n\n             Sr. No.              Name                       Designation\n\n             1      Dr. Prasad Khandekar                        Chairman\n\n             2      Dr. Krishna Warhade                      Member\n\n             3      Dr. Veera Talukdar                        Member\n\n             4      Dr. Siddhivinayak Kulkarni                  Member\n\n             5      Dr. Rohini Bhalerao                       Member\n\n             6      Dr. Nilesh Dhokane                       Member\n\n             7      Dr. Prakash Mainkar                   Member Secretary\n\n\n\n\n\n                                                                                                        Registrar\n                                                                   MIT-WPU",
+      "cleaned_text": "ADMISSION COMMITTEE\n\nAs per the directives of the university, the Admission Committee is constituted with the objective to ensure\na transparent, efficient, and merit-based admission process across all academic programs in accordance\nwith the norms laid down by regulatory authorities and university policies.\n\nThe constitution of the Admission Committee is as follows:\n\n Sr. No. Name Designation\n\n 1 Dr. Prasad Khandekar Chairman\n\n 2 Dr. Krishna Warhade Member\n\n 3 Dr. Veera Talukdar Member\n\n 4 Dr. Siddhivinayak Kulkarni Member\n\n 5 Dr. Rohini Bhalerao Member\n\n 6 Dr. Nilesh Dhokane Member\n\n 7 Dr. Prakash Mainkar Member Secretary\n\n Registrar\n MIT-WPU",
+      "text_characters": 1160,
+      "image_count": 2,
+      "page_size_points": {
+        "width": 594.96,
+        "height": 842.04
+      },
+      "warnings": []
+    }
+  ]
+}

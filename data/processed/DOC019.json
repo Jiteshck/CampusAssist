@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "document_id": "DOC019",
+  "document_title_hint": "Employee grievance redressal committee",
+  "source_category_hint": "excluded",
+  "source": {
+    "file_name": "DOC019_Employee-grievance-redressal-committee.pdf",
+    "file_path": "C:\\Users\\Jites\\.codex\\.chatgpt-projects\\g-p-6a7dea64816881918ca15608bbdc5ce8\\data\\raw\\excluded\\DOC019_Employee-grievance-redressal-committee.pdf",
+    "file_size_bytes": 266331,
+    "sha256": "c5a9db45f06af19b558be8b5e78640bcdbf85e94f50e477e26d55c5fda869bba"
+  },
+  "ingested_at": "2026-08-20T05:34:43.628018+00:00",
+  "pdf_metadata": {
+    "format": "PDF 1.7",
+    "producer": "PyPDF2"
+  },
+  "pdf_properties": {
+    "page_count": 1,
+    "is_encrypted": false
+  },
+  "classification": "text",
+  "ingestion_config": {
+    "enable_ocr": true,
+    "ocr_dpi": 250,
+    "ocr_language": "eng",
+    "ocr_page_segmentation_mode": 6,
+    "min_text_alnum": 40
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "extraction_method": "pymupdf",
+      "requires_ocr": false,
+      "raw_text": "            EMPLOYEE GRIEVANCE REDRESSAL COMMITTEE\n\n1.  The Employee Grievance Redressal Committee (EGRC) is formed to ensure transparency and prevent unfair\n    practices and to provide a mechanism to all employees for redressal of their grievances.\n\n2.  The committee has been constituted as follows (Committee as per Statutes Clause no.30 (2)):\n\n   Sr.\n                 Name                     Designation           Mobile Number\n  No\n        Dr. Ravikumar Chitnis\n   1                                                   Chairperson\n        Vice-Chancellor\n        Dr. Prasad Khandekar                            Special Invitee\n   2\n     CAO                                   Member\n        Dr. Deependra Sharma\n   3                                         Member\n       Dean nominated by BoM\n        Dr. Ashwin Kuchekar\n   4                                         Member\n     BoM Member\n        Dr. Vikrant Gaikwad\n   5                                         Member\n     BoM Member\n                                                                            All  the employees  of MIT-\n        Dr. Abhijeet Dhere\n   6                                         Member     WPU    can     email      at\n        Teacher nominated by Vice-Chancellor\n                                                                              registrar.office@mitwpu.edu.in\n        Dr. Rohini Kale\n                                                                                   for  any   complaint   and/or\n   7   Teacher nominated by Vice-Chancellor           Member\n                                                                               suggestion.\n        (Female)\n       Mr. Yogesh Shedge\n   8   Non-Teaching staff nominated by Vice-          Member\n        Chancellor\n        Dr. Nandkumar Nikam\n   9                                         Member\n      Member nominated by Academic Council\n        Dr. Nitin Khedkar                          Permanent Invitee\n   10\n        Director-HR                              Member\n       Mr. Ganesh Pokale\n   11                                     Member Secretary\n         Registrar\n\n\n\n\n\n                                                                                                        Registrar\n                                                                   MIT-WPU",
+      "cleaned_text": "EMPLOYEE GRIEVANCE REDRESSAL COMMITTEE\n\n1. The Employee Grievance Redressal Committee (EGRC) is formed to ensure transparency and prevent unfair\n practices and to provide a mechanism to all employees for redressal of their grievances.\n\n2. The committee has been constituted as follows (Committee as per Statutes Clause no.30 (2)):\n\n Sr.\n Name Designation Mobile Number\n No\n Dr. Ravikumar Chitnis\n 1 Chairperson\n Vice-Chancellor\n Dr. Prasad Khandekar Special Invitee\n 2\n CAO Member\n Dr. Deependra Sharma\n 3 Member\n Dean nominated by BoM\n Dr. Ashwin Kuchekar\n 4 Member\n BoM Member\n Dr. Vikrant Gaikwad\n 5 Member\n BoM Member\n All the employees of MIT-\n Dr. Abhijeet Dhere\n 6 Member WPU can email at\n Teacher nominated by Vice-Chancellor\n registrar.office@mitwpu.edu.in\n Dr. Rohini Kale\n for any complaint and/or\n 7 Teacher nominated by Vice-Chancellor Member\n suggestion.\n (Female)\n Mr. Yogesh Shedge\n 8 Non-Teaching staff nominated by Vice- Member\n Chancellor\n Dr. Nandkumar Nikam\n 9 Member\n Member nominated by Academic Council\n Dr. Nitin Khedkar Permanent Invitee\n 10\n Director-HR Member\n Mr. Ganesh Pokale\n 11 Member Secretary\n Registrar\n\n Registrar\n MIT-WPU",
+      "text_characters": 2320,
+      "image_count": 2,
+      "page_size_points": {
+        "width": 594.96,
+        "height": 842.04
+      },
+      "warnings": []
+    }
+  ]
+}

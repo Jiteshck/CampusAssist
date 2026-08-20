@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "document_id": "DOC015",
+  "document_title_hint": "Anti Ragging Squad",
+  "source_category_hint": "student_welfare",
+  "source": {
+    "file_name": "DOC015_Anti-Ragging-Squad.pdf",
+    "file_path": "C:\\Users\\Jites\\.codex\\.chatgpt-projects\\g-p-6a7dea64816881918ca15608bbdc5ce8\\data\\raw\\student_welfare\\DOC015_Anti-Ragging-Squad.pdf",
+    "file_size_bytes": 267002,
+    "sha256": "5bf0c8eadcc738a3e950b5702f9d2eab3d2e9be483d9fa0ea2308d1598bf95fb"
+  },
+  "ingested_at": "2026-08-20T05:34:48.637269+00:00",
+  "pdf_metadata": {
+    "format": "PDF 1.7",
+    "producer": "iLovePDF",
+    "modDate": "D:20260226093858Z"
+  },
+  "pdf_properties": {
+    "page_count": 1,
+    "is_encrypted": false
+  },
+  "classification": "text",
+  "ingestion_config": {
+    "enable_ocr": true,
+    "ocr_dpi": 250,
+    "ocr_language": "eng",
+    "ocr_page_segmentation_mode": 6,
+    "min_text_alnum": 40
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "extraction_method": "pymupdf",
+      "requires_ocr": false,
+      "raw_text": "                        ANTI-RAGGING SQUAD\n\n                    Sr.\n                        Name                  Designation\n                 No.\n\n                  1    Dr. Mangesh Bedekar             Chairman\n\n                  2    Dr. Anil Hiwale                Member\n\n                  3    Dr. Shantini Bokil              Member\n\n                  4    Mr. R. Dakshnamurthy           Member\n\n                  5    Dr. Hitesh Joshi            Member Secretary\n\n\nThe period of the committee will continue 30th June 2027 or till the next revision, whichever earlier.\n\nThe Anti-Ragging Squad operates under the supervision and guidance of the Anti-Ragging Committee.\n\nThe Anti-Ragging Squad plays a vital role in creating a safe and secure environment for all students,\nparticularly freshers, by acting as a deterrent against ragging and ensuring prompt action is taken against\nthose who engage in such activities. The Anti-Ragging squad role is to educate students about the menace\nof ragging and associated disciplinary actions through appropriate awareness initiatives.\n\n\n\n\n\n                                                                                                        Registrar\n                                                                   MIT-WPU",
+      "cleaned_text": "ANTI-RAGGING SQUAD\n\n Sr.\n Name Designation\n No.\n\n 1 Dr. Mangesh Bedekar Chairman\n\n 2 Dr. Anil Hiwale Member\n\n 3 Dr. Shantini Bokil Member\n\n 4 Mr. R. Dakshnamurthy Member\n\n 5 Dr. Hitesh Joshi Member Secretary\n\nThe period of the committee will continue 30th June 2027 or till the next revision, whichever earlier.\n\nThe Anti-Ragging Squad operates under the supervision and guidance of the Anti-Ragging Committee.\n\nThe Anti-Ragging Squad plays a vital role in creating a safe and secure environment for all students,\nparticularly freshers, by acting as a deterrent against ragging and ensuring prompt action is taken against\nthose who engage in such activities. The Anti-Ragging squad role is to educate students about the menace\nof ragging and associated disciplinary actions through appropriate awareness initiatives.\n\n Registrar\n MIT-WPU",
+      "text_characters": 1271,
+      "image_count": 2,
+      "page_size_points": {
+        "width": 594.96,
+        "height": 842.04
+      },
+      "warnings": []
+    }
+  ]
+}

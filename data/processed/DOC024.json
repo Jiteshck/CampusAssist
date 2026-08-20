@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "document_id": "DOC024",
+  "document_title_hint": "scrap disposal committee",
+  "source_category_hint": "excluded",
+  "source": {
+    "file_name": "DOC024_scrap-disposal-committee.pdf",
+    "file_path": "C:\\Users\\Jites\\.codex\\.chatgpt-projects\\g-p-6a7dea64816881918ca15608bbdc5ce8\\data\\raw\\excluded\\DOC024_scrap-disposal-committee.pdf",
+    "file_size_bytes": 268769,
+    "sha256": "809db187b2736eb83ac60b1dcbe077d409c79321bdd0a449c87b9b0bd80bf617"
+  },
+  "ingested_at": "2026-08-20T05:34:43.765347+00:00",
+  "pdf_metadata": {
+    "format": "PDF 1.7",
+    "producer": "PyPDF2"
+  },
+  "pdf_properties": {
+    "page_count": 1,
+    "is_encrypted": false
+  },
+  "classification": "text",
+  "ingestion_config": {
+    "enable_ocr": true,
+    "ocr_dpi": 250,
+    "ocr_language": "eng",
+    "ocr_page_segmentation_mode": 6,
+    "min_text_alnum": 40
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "extraction_method": "pymupdf",
+      "requires_ocr": false,
+      "raw_text": "                    SCRAP DISPOSAL COMMITTEE\n\nThe natural process of depletion and deterioration affects various university assets, including equipment,\nspares, accessories, furniture, and machinery. Over time, these items become non-functional or obsolete,\nthereby occupying valuable floor space and potentially posing environmental or safety risks such as\nleakage, rust, or seepage. To address this concern systematically and responsibly, it is essential to evaluate\nand dispose of such items through a structured process.\n\nAccordingly, a Scrap Disposal Committee is constituted to assess and recommend the safe and appropriate\ndisposal of such materials. The committee will comprise experts from various departments of the University\nto ensure fair and technically sound decisions. The constitution of the Scrap Disposal Committee is as\nfollows:\n\n  Sr.\n            Name               Department        Designation           Responsibility\n No.\n      Mr. Rhishikesh\n  1                                     Operations         Chairman    Overall coordination\n       Shrikhande\n                                                                   Compliance   with   university\n                                                                                    policies and statutory norms and\n  2   Mr. Mangesh Latpate          Office of Registrar      Member     coordinate with departments for\n                                                                            timely  and  transparent  scrap\n                                                                                   disposal.\n  3  CA Prashant Pawar           Finance & Accounts     Member    Accounting and Billing\n  4   Mr. Gokul Poman                     Facility          Member     Organizational logistics\n                                                             Look out from an Operational\n  5   Mr. Kshitij Sangale               Operations         Member\n                                                                                      activity perspective\n\n  6   Ms. Kalpana Bhosale       Purchase & Store (Infra)    Member    Tendering and cost negotiations\n\n                                                                       E-waste identification and\n  7   Mr. Pravin Raut                    IT            Member\n                                                                             segregation\n                                        Planning &                     Checking for any retrievals of\n  8   Mr. Yogesh Duse                              Member\n                                   Development              P&D related materials\n  9    Prof. Snehal Kolekar            Workshop         Member    Checking for any retrievals\n\n                                                                         Will be present at the time of\n  10   Mr. Arvind Ambre            Security & Vigilance     Member\n                                                                               disposal and weight calculation\n\n                                                Member    Accounting of material and\n  11   Mr. Sanjay Tembhurne            Central Store\n                                                                Secretary    ledger action\n\n\n\n\n                                                                                               Registrar\n                                                             MIT-WPU",
+      "cleaned_text": "SCRAP DISPOSAL COMMITTEE\n\nThe natural process of depletion and deterioration affects various university assets, including equipment,\nspares, accessories, furniture, and machinery. Over time, these items become non-functional or obsolete,\nthereby occupying valuable floor space and potentially posing environmental or safety risks such as\nleakage, rust, or seepage. To address this concern systematically and responsibly, it is essential to evaluate\nand dispose of such items through a structured process.\n\nAccordingly, a Scrap Disposal Committee is constituted to assess and recommend the safe and appropriate\ndisposal of such materials. The committee will comprise experts from various departments of the University\nto ensure fair and technically sound decisions. The constitution of the Scrap Disposal Committee is as\nfollows:\n\n Sr.\n Name Department Designation Responsibility\n No.\n Mr. Rhishikesh\n 1 Operations Chairman Overall coordination\n Shrikhande\n Compliance with university\n policies and statutory norms and\n 2 Mr. Mangesh Latpate Office of Registrar Member coordinate with departments for\n timely and transparent scrap\n disposal.\n 3 CA Prashant Pawar Finance & Accounts Member Accounting and Billing\n 4 Mr. Gokul Poman Facility Member Organizational logistics\n Look out from an Operational\n 5 Mr. Kshitij Sangale Operations Member\n activity perspective\n\n 6 Ms. Kalpana Bhosale Purchase & Store (Infra) Member Tendering and cost negotiations\n\n E-waste identification and\n 7 Mr. Pravin Raut IT Member\n segregation\n Planning & Checking for any retrievals of\n 8 Mr. Yogesh Duse Member\n Development P&D related materials\n 9 Prof. Snehal Kolekar Workshop Member Checking for any retrievals\n\n Will be present at the time of\n 10 Mr. Arvind Ambre Security & Vigilance Member\n disposal and weight calculation\n\n Member Accounting of material and\n 11 Mr. Sanjay Tembhurne Central Store\n Secretary ledger action\n\n Registrar\n MIT-WPU",
+      "text_characters": 3424,
+      "image_count": 2,
+      "page_size_points": {
+        "width": 594.96,
+        "height": 842.04
+      },
+      "warnings": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "document_id": "DOC003",
+  "document_title_hint": "Service Level Agreement",
+  "source_category_hint": "ssw_student_services",
+  "source": {
+    "file_name": "DOC003_Service Level Agreement.pdf",
+    "file_path": "C:\\Users\\Jites\\.codex\\.chatgpt-projects\\g-p-6a7dea64816881918ca15608bbdc5ce8\\data\\raw\\ssw_student_services\\DOC003_Service Level Agreement.pdf",
+    "file_size_bytes": 118843,
+    "sha256": "853be59cb7b5d3d26c14e49734536b999cf335f19ec9496f740db6ac1429935f"
+  },
+  "ingested_at": "2026-08-20T05:34:44.097627+00:00",
+  "pdf_metadata": {
+    "format": "PDF 1.7",
+    "creator": "HP Scan",
+    "producer": "iLovePDF",
+    "creationDate": "D:20221128161746-08'00'",
+    "modDate": "D:20230511090523Z"
+  },
+  "pdf_properties": {
+    "page_count": 1,
+    "is_encrypted": false
+  },
+  "classification": "text",
+  "ingestion_config": {
+    "enable_ocr": true,
+    "ocr_dpi": 250,
+    "ocr_language": "eng",
+    "ocr_page_segmentation_mode": 6,
+    "min_text_alnum": 40
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "extraction_method": "pymupdf",
+      "requires_ocr": false,
+      "raw_text": "                                                                                               Dr. Vishwanath Karad\n                                MIT WORLD PEACE\n                                                                     PUNE                    MIT·WPU  UNIVERSITY  I\n                                                                                       nc>fO.OGV FIEIEAACH. IOCW.NCJ'tATlOHI P\n\n                                     Four Decades of Educational Excellence\n\n  Ref. No. MllWPU/EXAM/2022/ ..2-'\\ C\\                                           28.11.2022\n                 Department of Examinations\n                        Service Level Agreement\n\n    Sr. No.      Section           Activity                                  Query Addressing Time\n   1           Records          Bonafide Certificate                          4 Days\n   2           Records         Program Completion Certificate                4 Days\n   3           Records           Trimester to Semester Conversion Certificate     4 Days\n   4           Records          Consolidated Grade Card                    5 Days\n   5           Records           Duplicate Grade Card                       4 Days\n   6           Records         Marks Obtained Certificate                    4 Days\n   7           Records            Certificate of Backlog Summary                4 Days\n   8           Records         Degree Verification                         3 Days\n   9            Results          Grade Cards and their verification              3 Days\n   10           Results          Degree Attestation for higher studies              1 Day\n   11           Results          Degree Collection through authorisation           1 Day\n   12         Exams           Queries pertaining to Examination               Real time basis\n   13         Exams            Queries pertaining to UFM                     Real time basis\n   14           Results          Percentage Conversion Certificate              4 Days\n   15           Results            Transcript for higher studies.                  5 working days\n   16         Exams            Applying for Various Examinations - Exam      As per Exam Activity Schedule-\n                                 forms                                             Available on University Website\n   17        Exams           Rechecking form live                             Within 5 days after result declaration\n    18           Results           CAP/Result Declaration                     As per University Policy\n\n\n\n\n\n                                      m t0 S. No. 124, Paud Road, Kothrud, Pune 411 038 ( Mah.) India\n0 +91 20 3027 3400 / 3027 3459 0 +91 20 2544 2770 0 www.mitwpu.com",
+      "cleaned_text": "Dr. Vishwanath Karad\n MIT WORLD PEACE\n PUNE MIT·WPU UNIVERSITY I\n nc>fO.OGV FIEIEAACH. IOCW.NCJ'tATlOHI P\n\n Four Decades of Educational Excellence\n\n Ref. No. MllWPU/EXAM/2022/ ..2-'\\ C\\ 28.11.2022\n Department of Examinations\n Service Level Agreement\n\n Sr. No. Section Activity Query Addressing Time\n 1 Records Bonafide Certificate 4 Days\n 2 Records Program Completion Certificate 4 Days\n 3 Records Trimester to Semester Conversion Certificate 4 Days\n 4 Records Consolidated Grade Card 5 Days\n 5 Records Duplicate Grade Card 4 Days\n 6 Records Marks Obtained Certificate 4 Days\n 7 Records Certificate of Backlog Summary 4 Days\n 8 Records Degree Verification 3 Days\n 9 Results Grade Cards and their verification 3 Days\n 10 Results Degree Attestation for higher studies 1 Day\n 11 Results Degree Collection through authorisation 1 Day\n 12 Exams Queries pertaining to Examination Real time basis\n 13 Exams Queries pertaining to UFM Real time basis\n 14 Results Percentage Conversion Certificate 4 Days\n 15 Results Transcript for higher studies. 5 working days\n 16 Exams Applying for Various Examinations - Exam As per Exam Activity Scheduleforms Available on University Website\n 17 Exams Rechecking form live Within 5 days after result declaration\n 18 Results CAP/Result Declaration As per University Policy\n\n m t0 S. No. 124, Paud Road, Kothrud, Pune 411 038 ( Mah.) India\n0 +91 20 3027 3400 / 3027 3459 0 +91 20 2544 2770 0 www.mitwpu.com",
+      "text_characters": 2700,
+      "image_count": 4,
+      "page_size_points": {
+        "width": 596.12,
+        "height": 841.98
+      },
+      "warnings": []
+    }
+  ]
+}
