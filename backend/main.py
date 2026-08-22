@@ -6,7 +6,7 @@ from pydantic import BaseModel, Field
 from .config import get_settings
 from .embeddings import embed_texts
 from .vector_store import search_chunks
-
+from .generator import generate_answer
 
 settings = get_settings()
 app = FastAPI(title="CampusAssist API", version="0.1.0")
@@ -35,6 +35,9 @@ class SearchResult(BaseModel):
     text: str
     similarity: float
 
+class ChatResponse(BaseModel):
+    answer: str
+    sources: list[SearchResult]
 
 @app.get("/health")
 def health() -> dict[str, str]:
@@ -48,3 +51,23 @@ async def search(request: SearchRequest) -> list[dict]:
         return await run_in_threadpool(search_chunks, settings.supabase_db_url, embedding, request.limit)
     except Exception as exc:
         raise HTTPException(status_code=503, detail="Search service is temporarily unavailable.") from exc
+
+
+@app.post("/chat", response_model=ChatResponse)
+async def chat(request: SearchRequest) -> dict:
+    try:
+        # 1. Get embedding
+        embedding = (await run_in_threadpool(embed_texts, [request.query], settings.embedding_model))[0]
+        
+        # 2. Search Supabase
+        retrieved_chunks = await run_in_threadpool(search_chunks, settings.supabase_db_url, embedding, request.limit)
+        
+        # 3. Generate Answer using Gemini
+        answer = await run_in_threadpool(generate_answer, request.query, retrieved_chunks)
+        
+        return {
+            "answer": answer,
+            "sources": retrieved_chunks
+        }
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail="Chat service encountered an error.") from exc
