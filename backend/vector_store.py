@@ -48,8 +48,20 @@ def search_chunks(database_url: str, embedding: list[float], limit: int) -> list
     try:
         from psycopg.rows import dict_row
     except ImportError as exc:
-        raise RuntimeError("Install dependencies with: python -m pip install -r requirements.txt") from exc
+        raise RuntimeError(
+            "Install dependencies with: python -m pip install -r requirements.txt"
+        ) from exc
+
     with _connection(database_url) as connection:
         with connection.cursor(row_factory=dict_row) as cursor:
-            cursor.execute("SELECT * FROM public.match_document_chunks(%s, %s)", (embedding, limit))
+            cursor.execute(
+                """
+                SELECT *
+                FROM public.match_document_chunks(
+                    %s::vector,
+                    %s::integer
+                )
+                """,
+                (embedding, limit),
+            )
             return list(cursor.fetchall())
