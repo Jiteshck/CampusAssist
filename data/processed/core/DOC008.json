@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "document_id": "DOC008",
+  "document_title_hint": "Examination Activity Schedule First Year Only",
+  "source_category_hint": "examination",
+  "source": {
+    "file_name": "DOC008_Examination Activity Schedule First Year Only.pdf",
+    "file_path": "F:\\MIT_WPU SEM 5\\CampusAssist (PBL)\\Code\\data\\raw\\examination\\DOC008_Examination Activity Schedule First Year Only.pdf",
+    "file_size_bytes": 94253,
+    "sha256": "03b5e0114198a80f08b3e9dc3d5828b3810809a63f2db39bab9633412b223af9"
+  },
+  "ingested_at": "2026-08-23T08:34:12.052138+00:00",
+  "pdf_metadata": {
+    "format": "PDF 1.4",
+    "producer": "iLovePDF",
+    "modDate": "D:20250726121228Z"
+  },
+  "pdf_properties": {
+    "page_count": 1,
+    "is_encrypted": false
+  },
+  "classification": "scanned",
+  "ingestion_config": {
+    "enable_ocr": true,
+    "ocr_dpi": 250,
+    "ocr_language": "eng",
+    "ocr_page_segmentation_mode": 6,
+    "min_text_alnum": 40
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "extraction_method": "tesseract_ocr",
+      "requires_ocr": true,
+      "raw_text": "ds Dr. Vishwanath Kerad\n\" | MIT WORLD PEACE\nMIT-WPU | UNIVERSITY | Pune\n9 Reprise TRCHLOGY, REREMACHL DOG, ROHAN PATI IPS\nExamination Activity Schedule for the Academic Year 2025-26 (All First Year Students)\nBammer | cavity | avn |\n‘Activity 1,10, V, VIL,LX,XD (1,1V,Vi, VIH,X, XID\nSo ee eee\n[Academie instruction duration ___—~=~*~“*~*~*~*~*~*~*~dtCSCS*CSC Andee Calendar 0g 26 | asriubag | aeDecas | san-a6 | o-May-a6 |\nICCAs/TCAsMorksenny Window ——SSSSCS~—~SSS~sSSSSSCS~—~—~—S*SY SCR eprng | a Sepa | OFeb BG | OFC aS\nIMidTermiamiocas)——=SSSS*~*~“*‘“*~*~*~*~*~*~*~*~*~*~dCSC*CSC*C Ree Academe Galena 2008 26 | «ORG | Oras | opMarz6 | a0-Mara6\nILCA2 Marks entry Window __———~—~=S*d Cin Convocation Diva vacation | 6Oee25 | as-Oeveg | ar Maraé | a7-Mara6\n(CCAz Mid Term) Marks entry Window ____———~—~—~SS——*dtC—Coniring Convocation Divalivacation | 60e-a5 | _a5-Ost-ag__| _axMaras | _27Mara6_|\nLRG | nteatttnidy | wtmes | ots | wart | ma\n[Hall Ticket Generation-Bachlog &Regulor Exam SSSCSCSCSCSCSCSSSSSCSCSCSCSCS*SdC ag | ae ag | Mara | GMa\naa\nacklog}\nSea | etenrmwemnmnemin | vores | mms | earee | rae |\n[Rxamination Conduction _—=SSSSS*~*~*~C~*~S*S*S~*~dCS*SC*~C*~*~S*CS Per Academie Calendar «dt a Dew ag | a Dew as | aa May-26 | asus |\nfUMIcHearing —=SS~*~“~*“~*~*~“~*~*~*~S~S*S*S*S*SSSCSSC* ope between dates | aa Dae as | Tan 26 | ag Mayne | ag Jura —|\n[Exigency Exam ResultDeclration, __——=S*~SSSSSSSSCve Schedles «dae |e eee | aga | Anat\nDeputy Controller of Examinations & or g = x Deputy Controller of Examinations\nDiv-1 and 3 AI ca Karey . Div-2 and 4\n\nController of ations: i F ats :\n\nMITWPU {IS | Mit-wPU | Gl)’\n\nmld Wier ip ges XI}:\n\n‘2, \\ Pune-38. /.§\nEAS Academic Year 2025-26, EAS first year_Students July 26, 2025 NS cof ena”\n—_——_—_——_——* Lr\n",
+      "cleaned_text": "ds Dr. Vishwanath Kerad\n\" | MIT WORLD PEACE\nMIT-WPU | UNIVERSITY | Pune\n9 Reprise TRCHLOGY, REREMACHL DOG, ROHAN PATI IPS\nExamination Activity Schedule for the Academic Year 2025-26 (All First Year Students)\nBammer | cavity | avn |\n‘Activity 1,10, V, VIL,LX,XD (1,1V,Vi, VIH,X, XID\nSo ee eee\n[Academie instruction duration ___—~=~*~“*~*~*~*~*~*~*~dtCSCS*CSC Andee Calendar 0g 26 | asriubag | aeDecas | san-a6 | o-May-a6 |\nICCAs/TCAsMorksenny Window ——SSSSCS~—~SSS~sSSSSSCS~—~—~—S*SY SCR eprng | a Sepa | OFeb BG | OFC aS\nIMidTermiamiocas)——=SSSS*~*~“*‘“*~*~*~*~*~*~*~*~*~*~dCSC*CSC*C Ree Academe Galena 2008 26 | «ORG | Oras | opMarz6 | a0-Mara6\nILCA2 Marks entry Window __———~—~=S*d Cin Convocation Diva vacation | 6Oee25 | as-Oeveg | ar Maraé | a7-Mara6\n(CCAz Mid Term) Marks entry Window ____———~—~—~SS——*dtC—Coniring Convocation Divalivacation | 60e-a5 | _a5-Ost-ag__| _axMaras | _27Mara6_|\nLRG | nteatttnidy | wtmes | ots | wart | ma\n[Hall Ticket Generation-Bachlog &Regulor Exam SSSCSCSCSCSCSCSSSSSCSCSCSCSCS*SdC ag | ae ag | Mara | GMa\naa\nacklog}\nSea | etenrmwemnmnemin | vores | mms | earee | rae |\n[Rxamination Conduction _—=SSSSS*~*~*~C~*~S*S*S~*~dCS*SC*~C*~*~S*CS Per Academie Calendar «dt a Dew ag | a Dew as | aa May-26 | asus |\nfUMIcHearing —=SS~*~“~*“~*~*~“~*~*~*~S~S*S*S*S*SSSCSSC* ope between dates | aa Dae as | Tan 26 | ag Mayne | ag Jura —|\n[Exigency Exam ResultDeclration, __——=S*~SSSSSSSSCve Schedles «dae |e eee | aga | Anat\nDeputy Controller of Examinations & or g = x Deputy Controller of Examinations\nDiv-1 and 3 AI ca Karey . Div-2 and 4\n\nController of ations: i F ats :\n\nMITWPU {IS | Mit-wPU | Gl)’\n\nmld Wier ip ges XI}:\n\n‘2, \\ Pune-38. /.§\nEAS Academic Year 2025-26, EAS first year_Students July 26, 2025 NS cof ena”\n—_——_—_——_——* Lr",
+      "text_characters": 1763,
+      "image_count": 21,
+      "page_size_points": {
+        "width": 841.68,
+        "height": 595.2
+      },
+      "warnings": []
+    }
+  ]
+}

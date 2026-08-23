@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "document_id": "DOC020",
+  "document_title_hint": "Equivalence committee",
+  "source_category_hint": "academic_special",
+  "source": {
+    "file_name": "DOC020_Equivalence-committee.pdf",
+    "file_path": "F:\\MIT_WPU SEM 5\\CampusAssist (PBL)\\Code\\data\\raw\\academic_special\\DOC020_Equivalence-committee.pdf",
+    "file_size_bytes": 266162,
+    "sha256": "fb329133983f4a864d9fa5d2c7cb32b08ede487d5da826994e49f2e7025fec8e"
+  },
+  "ingested_at": "2026-08-23T08:34:05.681683+00:00",
+  "pdf_metadata": {
+    "format": "PDF 1.7",
+    "producer": "PyPDF2"
+  },
+  "pdf_properties": {
+    "page_count": 1,
+    "is_encrypted": false
+  },
+  "classification": "text",
+  "ingestion_config": {
+    "enable_ocr": true,
+    "ocr_dpi": 250,
+    "ocr_language": "eng",
+    "ocr_page_segmentation_mode": 6,
+    "min_text_alnum": 40
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "extraction_method": "pymupdf",
+      "requires_ocr": false,
+      "raw_text": "                   EQUIVALENCE COMMITEE\n              (Committee for Equivalence and Mapping of Credits earned from\n                           other Universities to MIT - WPU System)\n\n          Sr.\n               Name of Official                   Designation\n         No.\n\n         1   Dean - Academics                       Chairman\n\n                Dr. Siddhivinayak Kulkarni\n         2                                     Member\n              (One Professor)\n                Dr. Sunil B. Somani\n         3                                     Member\n              (One Associate Professor)\n                Dr. Veera Talukdar\n         4                                     Member\n                 (Controller of Examinations)\n                                 Two floating members to be taken from\n                                                 the concerned School / Dept on case-to-\n         5     --\n                                                case basis which the equivalence is\n                                                            sought\n\n         6    Dr. Renuka Suryawanshi                Member\n\n                  Prof. Niraj S. Topare\n         7                                  Member Secretary\n              (One Assistant Professor)\n\nThe role of the committee is to study the transfer cases and prepare the equivalence report along\nwith the recommendation.\n\nAll are advised to approach the committee for transfer/equivalence cases.\n\n\n\n\n\n                                                                                        Registrar\n                                                        MIT-WPU",
+      "cleaned_text": "EQUIVALENCE COMMITEE\n (Committee for Equivalence and Mapping of Credits earned from\n other Universities to MIT - WPU System)\n\n Sr.\n Name of Official Designation\n No.\n\n 1 Dean - Academics Chairman\n\n Dr. Siddhivinayak Kulkarni\n 2 Member\n (One Professor)\n Dr. Sunil B. Somani\n 3 Member\n (One Associate Professor)\n Dr. Veera Talukdar\n 4 Member\n (Controller of Examinations)\n Two floating members to be taken from\n the concerned School / Dept on case-to-\n 5 --\n case basis which the equivalence is\n sought\n\n 6 Dr. Renuka Suryawanshi Member\n\n Prof. Niraj S. Topare\n 7 Member Secretary\n (One Assistant Professor)\n\nThe role of the committee is to study the transfer cases and prepare the equivalence report along\nwith the recommendation.\n\nAll are advised to approach the committee for transfer/equivalence cases.\n\n Registrar\n MIT-WPU",
+      "text_characters": 1624,
+      "image_count": 2,
+      "page_size_points": {
+        "width": 594.96,
+        "height": 842.04
+      },
+      "warnings": []
+    }
+  ]
+}

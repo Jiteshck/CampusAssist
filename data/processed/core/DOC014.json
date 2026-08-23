@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "document_id": "DOC014",
+  "document_title_hint": "SC ST Cell and Equal Opportunity Cell",
+  "source_category_hint": "student_welfare",
+  "source": {
+    "file_name": "DOC014_SC--ST Cell and Equal Opportunity Cell.pdf",
+    "file_path": "F:\\MIT_WPU SEM 5\\CampusAssist (PBL)\\Code\\data\\raw\\student_welfare\\DOC014_SC--ST Cell and Equal Opportunity Cell.pdf",
+    "file_size_bytes": 79897,
+    "sha256": "f5b314ab675084aebc5efda6163069ad8dd243598740eab390d07d40ac8394db"
+  },
+  "ingested_at": "2026-08-23T08:34:12.241681+00:00",
+  "pdf_metadata": {
+    "format": "PDF 1.4",
+    "title": "SC--ST Committee At MIT-WPU, Pune",
+    "creator": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+    "producer": "Skia/PDF m151",
+    "creationDate": "D:20260819172519+00'00'",
+    "modDate": "D:20260819172519+00'00'"
+  },
+  "pdf_properties": {
+    "page_count": 2,
+    "is_encrypted": false
+  },
+  "classification": "text",
+  "ingestion_config": {
+    "enable_ocr": true,
+    "ocr_dpi": 250,
+    "ocr_language": "eng",
+    "ocr_page_segmentation_mode": 6,
+    "min_text_alnum": 40
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "extraction_method": "pymupdf",
+      "requires_ocr": false,
+      "raw_text": "SC / ST Cell and Equal Opportunity\nCell\n\n\nAs per the guidelines received from University Grants Commission (Prevention of caste-\nbased discrimination in higher education institutions). MIT-WPU has constituted a\ndedicated SC/ST Committee to address complaints related to caste-based\ndiscrimination. The committee is responsible for investigating incidents, taking\nappropriate actions and ensuring that justice is served. We guarantee confidentiality and\nimpartiality throughout the complaint resolution process.\n\n\nAt MIT World Peace University, we are committed to fostering an inclusive and respectful\nenvironment for all students and staff. We strictly prohibit any form of caste-based\ndiscrimination and strive to ensure that all students and staff, regardless of their caste\nbackground, feel safe and supported on our campus.\n\n\n\n\n\n   Sr. No.       Name                            Designation                   Mobile\n\n\n   1                    Dr. Vinod Jadhav                      Chairman                                      All the Students of MIT- WPU can email\n\n                                                                                                                    at\n   2                    Dr. Vikrant Gaikwad                        Liaison Officer / Anti-           scstc@mitwpu.edu.in\n                                                                   Discrimination Officer                      for any complaint and/or suggestion.\n\n\n   3                   Mr. Gautam Narwade                Member\n\n\n   4                    Dr. Vinita Ahire                     Member\n\n\n   5                    Dr. Krishna Warhade                 Member\n\n\n   6                   Mr. Sadanand Borse                 Member\n\n\n   7                   Mr. Dilip Gaikwad                   Member\n\n\n   8                    Dr. Shubhangi Gaikwad               Member Secretary\n\n\n\n\n\nWe are here to support you and ensure that your learning environment is free from\ndiscrimination. Your courage to speak up helps us maintain the values of equality and\nrespect that we uphold at MIT- WPU. Complainant from SC/ST/OBC categories who face",
+      "cleaned_text": "SC / ST Cell and Equal Opportunity\nCell\n\nAs per the guidelines received from University Grants Commission (Prevention of castebased discrimination in higher education institutions). MIT-WPU has constituted a\ndedicated SC/ST Committee to address complaints related to caste-based\ndiscrimination. The committee is responsible for investigating incidents, taking\nappropriate actions and ensuring that justice is served. We guarantee confidentiality and\nimpartiality throughout the complaint resolution process.\n\nAt MIT World Peace University, we are committed to fostering an inclusive and respectful\nenvironment for all students and staff. We strictly prohibit any form of caste-based\ndiscrimination and strive to ensure that all students and staff, regardless of their caste\nbackground, feel safe and supported on our campus.\n\n Sr. No. Name Designation Mobile\n\n 1 Dr. Vinod Jadhav Chairman All the Students of MIT- WPU can email\n\n at\n 2 Dr. Vikrant Gaikwad Liaison Officer / Anti- scstc@mitwpu.edu.in\n Discrimination Officer for any complaint and/or suggestion.\n\n 3 Mr. Gautam Narwade Member\n\n 4 Dr. Vinita Ahire Member\n\n 5 Dr. Krishna Warhade Member\n\n 6 Mr. Sadanand Borse Member\n\n 7 Mr. Dilip Gaikwad Member\n\n 8 Dr. Shubhangi Gaikwad Member Secretary\n\nWe are here to support you and ensure that your learning environment is free from\ndiscrimination. Your courage to speak up helps us maintain the values of equality and\nrespect that we uphold at MIT- WPU. Complainant from SC/ST/OBC categories who face",
+      "text_characters": 2132,
+      "image_count": 0,
+      "page_size_points": {
+        "width": 841.92,
+        "height": 1191.12
+      },
+      "warnings": []
+    },
+    {
+      "page_number": 2,
+      "extraction_method": "pymupdf",
+      "requires_ocr": false,
+      "raw_text": "any form of caste-based discrimination can reach out to the SC/ST Committee through\nthe link provided below\n\n\n    Submit Complaint Form",
+      "cleaned_text": "any form of caste-based discrimination can reach out to the SC/ST Committee through\nthe link provided below\n\n Submit Complaint Form",
+      "text_characters": 135,
+      "image_count": 0,
+      "page_size_points": {
+        "width": 841.92,
+        "height": 1191.12
+      },
+      "warnings": []
+    }
+  ]
+}

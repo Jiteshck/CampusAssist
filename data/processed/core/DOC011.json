@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "document_id": "DOC011",
+  "document_title_hint": "Anti Ragging Committee",
+  "source_category_hint": "student_welfare",
+  "source": {
+    "file_name": "DOC011_Anti-Ragging Committee.pdf",
+    "file_path": "F:\\MIT_WPU SEM 5\\CampusAssist (PBL)\\Code\\data\\raw\\student_welfare\\DOC011_Anti-Ragging Committee.pdf",
+    "file_size_bytes": 101713,
+    "sha256": "f8b23d0d67e6659af8898238c6d5d8d24f0e14d2d36f12238eba76537e608c38"
+  },
+  "ingested_at": "2026-08-23T08:34:12.162466+00:00",
+  "pdf_metadata": {
+    "format": "PDF 1.7",
+    "author": "Manoj Bhosale",
+    "creator": "Microsoft® Word for Microsoft 365",
+    "producer": "iLovePDF",
+    "creationDate": "D:20250722170601+05'30'",
+    "modDate": "D:20250725052533Z"
+  },
+  "pdf_properties": {
+    "page_count": 1,
+    "is_encrypted": false
+  },
+  "classification": "text",
+  "ingestion_config": {
+    "enable_ocr": true,
+    "ocr_dpi": 250,
+    "ocr_language": "eng",
+    "ocr_page_segmentation_mode": 6,
+    "min_text_alnum": 40
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "extraction_method": "pymupdf",
+      "requires_ocr": false,
+      "raw_text": "MIT-WPU/Registrar/330105(09)/2025                                    Date: 1st July 2025\n\n                      ANTI-RAGGING COMMITTEE\n\nAccording to the Maharashtra Prohibition of Ragging Act 1999, UGC Regulation on Curbing Menace of\nRagging in Higher Educational Institutions 2009 and AICTE notification no.F.No.37-3/Legal/AICTE/2009\ndated 01 July 2009, Anti-Ragging Committee of the University is constituted as below:\n\n        Sr.\n                Name                      Designation               Mobile\n       No.\n        1    Dr. Anil Hiwale         Chairman                           7350885289\n        2    Mrs. Amruta Dixit      Member                            9604853501\n        3    Mr. Mahesh Mahajan    Member                            9145001197\n        4    Mr. Sunil Kadam         Parent Representative (Management)     8016809423\n        5    Mr. Mayur Dhanwani     Student Representative (Liberal Arts)    9827098271\n        6    Mr. Prathmesh Jagdale    Student Representative (Management)    9158163471\n        7    Ms. Debasmita Banik     Student Representative (Commerce)     9362031143\n        8    Mr. Kuldeep Kadam      Student Representative (Management)    7378353102\n        9    Mr. Praveen Mandavkar   Police Representative                 8668395149\n       10   Mr. Harsh Dudhe        Media Representative                 9096332565\n       11    Dr. Dhrupa Bhatia        Ladies Representative                 7620178951\n       12    Dr. Sunil B. Somani     Member Secretary                    9422501556\n\nThe period of the committee will continue 30th June 2027 or till the next revision, whichever earlier.\n\nAll the employees and students of MIT-WPU can contact the Chairperson or any member of the Anti-\nragging committee or email argc@mitwpu.edu.in for a complaint and /or any suggestion.\n\n\n\n\n\n                                                                                                Registrar\n                                                             MIT-WPU",
+      "cleaned_text": "MIT-WPU/Registrar/330105(09)/2025 Date: 1st July 2025\n\n ANTI-RAGGING COMMITTEE\n\nAccording to the Maharashtra Prohibition of Ragging Act 1999, UGC Regulation on Curbing Menace of\nRagging in Higher Educational Institutions 2009 and AICTE notification no.F.No.37-3/Legal/AICTE/2009\ndated 01 July 2009, Anti-Ragging Committee of the University is constituted as below:\n\n Sr.\n Name Designation Mobile\n No.\n 1 Dr. Anil Hiwale Chairman 7350885289\n 2 Mrs. Amruta Dixit Member 9604853501\n 3 Mr. Mahesh Mahajan Member 9145001197\n 4 Mr. Sunil Kadam Parent Representative (Management) 8016809423\n 5 Mr. Mayur Dhanwani Student Representative (Liberal Arts) 9827098271\n 6 Mr. Prathmesh Jagdale Student Representative (Management) 9158163471\n 7 Ms. Debasmita Banik Student Representative (Commerce) 9362031143\n 8 Mr. Kuldeep Kadam Student Representative (Management) 7378353102\n 9 Mr. Praveen Mandavkar Police Representative 8668395149\n 10 Mr. Harsh Dudhe Media Representative 9096332565\n 11 Dr. Dhrupa Bhatia Ladies Representative 7620178951\n 12 Dr. Sunil B. Somani Member Secretary 9422501556\n\nThe period of the committee will continue 30th June 2027 or till the next revision, whichever earlier.\n\nAll the employees and students of MIT-WPU can contact the Chairperson or any member of the Antiragging committee or email argc@mitwpu.edu.in for a complaint and /or any suggestion.\n\n Registrar\n MIT-WPU",
+      "text_characters": 2006,
+      "image_count": 2,
+      "page_size_points": {
+        "width": 595.32,
+        "height": 841.92
+      },
+      "warnings": []
+    }
+  ]
+}

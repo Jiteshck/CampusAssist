@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "document_id": "DOC013",
+  "document_title_hint": "Internal complaints committee",
+  "source_category_hint": "student_welfare",
+  "source": {
+    "file_name": "DOC013_Internal-complaints-committee.pdf",
+    "file_path": "F:\\MIT_WPU SEM 5\\CampusAssist (PBL)\\Code\\data\\raw\\student_welfare\\DOC013_Internal-complaints-committee.pdf",
+    "file_size_bytes": 266089,
+    "sha256": "fc65dbff44772afea2d61a4c1999bbea3190447e0d4311a0b56fd4f8f638f3c7"
+  },
+  "ingested_at": "2026-08-23T08:34:12.211150+00:00",
+  "pdf_metadata": {
+    "format": "PDF 1.7",
+    "producer": "PyPDF2"
+  },
+  "pdf_properties": {
+    "page_count": 1,
+    "is_encrypted": false
+  },
+  "classification": "text",
+  "ingestion_config": {
+    "enable_ocr": true,
+    "ocr_dpi": 250,
+    "ocr_language": "eng",
+    "ocr_page_segmentation_mode": 6,
+    "min_text_alnum": 40
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "extraction_method": "pymupdf",
+      "requires_ocr": false,
+      "raw_text": "                  INTERNAL COMPLAINTS COMMITTEE\n\nMIT-WPU constituted following committee as per the University Grants Commission (Prevention,\nprohibition and redressal of sexual harassment of women employees and students in higher educational\ninstitutions) Regulations, 2015.\n\n\n      Sr.\n               Name                 Designation                 Email\n    No\n      1    Dr. Shilpa Paygude                Chairperson\n      2    Dr. Meenal Pendse              Member\n      3    Dr. Pournima Inamdar           Member\n      4    Mrs. Suvarna Ranade            Member\n      5    Dr. Mrunal Annadate            Member\n                                                                    All   the   employees   and\n      6    Mr. Arun Shinde               Member                                                                      students  of MIT-WPU can\n      7    Adv. Eeshani Joshi              Outside Member       email  at icc@mitwpu.edu.in\n                                                                          for a complaint and /or any      8    Dr. A. R. Chabukswar            Member\n                                                                      suggestion.\n      9    Ms. Akshita Saxena           Student Member (UG)\n     10   Ms. Muskan Yadav           Student Member (UG)\n     11   Mr. Prithvi Raj Shinde        Student Member (PG)\n     12    Dr. Anjali Askhedkar        Member (Research)\n     13    Dr. Aparna Pathak           Member Secretary\n\n\n\n\n\n                                                                                               Registrar\n                                                             MIT-WPU",
+      "cleaned_text": "INTERNAL COMPLAINTS COMMITTEE\n\nMIT-WPU constituted following committee as per the University Grants Commission (Prevention,\nprohibition and redressal of sexual harassment of women employees and students in higher educational\ninstitutions) Regulations, 2015.\n\n Sr.\n Name Designation Email\n No\n 1 Dr. Shilpa Paygude Chairperson\n 2 Dr. Meenal Pendse Member\n 3 Dr. Pournima Inamdar Member\n 4 Mrs. Suvarna Ranade Member\n 5 Dr. Mrunal Annadate Member\n All the employees and\n 6 Mr. Arun Shinde Member students of MIT-WPU can\n 7 Adv. Eeshani Joshi Outside Member email at icc@mitwpu.edu.in\n for a complaint and /or any 8 Dr. A. R. Chabukswar Member\n suggestion.\n 9 Ms. Akshita Saxena Student Member (UG)\n 10 Ms. Muskan Yadav Student Member (UG)\n 11 Mr. Prithvi Raj Shinde Student Member (PG)\n 12 Dr. Anjali Askhedkar Member (Research)\n 13 Dr. Aparna Pathak Member Secretary\n\n Registrar\n MIT-WPU",
+      "text_characters": 1649,
+      "image_count": 2,
+      "page_size_points": {
+        "width": 594.96,
+        "height": 842.04
+      },
+      "warnings": []
+    }
+  ]
+}
