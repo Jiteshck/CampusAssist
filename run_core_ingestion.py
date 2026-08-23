@@ -9,16 +9,25 @@ from campusassist_ingestion.pipeline import ingest_pdf
 
 
 CORE_DOCUMENT_IDS = {
+    "DOC001",
     "DOC002",
     "DOC003",
     "DOC004",
     "DOC005",
     "DOC006",
     "DOC007",
+    "DOC008",
     "DOC009",
+    "DOC010",
+    "DOC011",
     "DOC012",
+    "DOC013",
+    "DOC014",
+    "DOC015",
     "DOC016",
+    "DOC017",
     "DOC018",
+    "DOC020",
 }
 
 
