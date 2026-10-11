@@ -1,15 +1,18 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Send, User, GraduationCap, BookOpen, Loader2, Menu, X, MessageSquare, Calculator, FileCheck, XCircle, ArrowRight } from 'lucide-react';
+import { Send, User, GraduationCap, BookOpen, Loader2, Menu, X, MessageSquare, Calculator, FileCheck, ArrowRight, LogOut } from 'lucide-react';
 import ReactMarkdown from 'react-markdown';
 import { AttendanceCalculator } from './pages/AttendanceCalculator';
+import { AuthPage } from './components/layout/AuthPage';
 
 function App() {
+  // Authentication State
+  const [user, setUser] = useState(null); // null means not logged in
+
   // Navigation & User State
   const [activeView, setActiveView] = useState('chat'); 
   const [sidebarOpen, setSidebarOpen] = useState(true);
-  const userName = "Jitesh"; // Temporary username for login simulation
 
-  // Chat State (Starts empty now)
+  // Chat State
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState('');
   const [isLoading, setIsLoading] = useState(false);
@@ -17,9 +20,6 @@ function App() {
 
   // Tool State
   const [showCalculator, setShowCalculator] = useState(false);
-  const [attConducted, setAttConducted] = useState('');
-  const [attAttended, setAttAttended] = useState('');
-  const [attResult, setAttResult] = useState(null);
 
   const scrollToBottom = () => {
     messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
@@ -31,7 +31,6 @@ function App() {
     }
   }, [messages, activeView, isLoading]);
 
-  // Dynamic Greeting Logic
   const getGreeting = () => {
     const hour = new Date().getHours();
     if (hour < 12) return 'Good morning';
@@ -39,7 +38,6 @@ function App() {
     return 'Good evening';
   };
 
-  // Handle Chat Submission
   const handleSend = async (queryText) => {
     if (!queryText.trim()) return;
 
@@ -70,29 +68,17 @@ function App() {
     handleSend(input);
   };
 
-  // Handle Attendance Calculation
-  const calculateAttendance = async (e) => {
-    e.preventDefault();
-    try {
-      const res = await fetch('http://127.0.0.1:8000/tools/attendance', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ conducted: parseInt(attConducted), attended: parseInt(attAttended) })
-      });
-      if (!res.ok) throw new Error("Invalid input");
-      const data = await res.json();
-      setAttResult(data);
-    } catch (err) {
-      alert("Please enter valid attendance numbers.");
-    }
-  };
-
   const suggestionCards = [
     { category: 'ACADEMIC', text: 'What are the requirements for appearing in the semester examination?' },
     { category: 'ATTENDANCE', text: 'What is the procedure for condonation of medical leave?' },
     { category: 'EXAMINATIONS', text: 'What happens if I miss my mid-term exam?' },
     { category: 'CAMPUS SERVICES', text: 'What is the exact procedure to get a bonafide certificate?' }
   ];
+
+  // If user is not authenticated, render the AuthPage
+  if (!user) {
+    return <AuthPage onLoginSuccess={(name) => setUser(name)} />;
+  }
 
   return (
     <div className="flex h-screen bg-white font-sans overflow-hidden">
@@ -132,6 +118,17 @@ function App() {
             <span className="font-medium text-sm">Eligibility Checker</span>
           </button>
         </nav>
+
+        {/* Logout button at bottom of sidebar */}
+        <div className="p-3 border-t border-slate-800">
+          <button 
+            onClick={() => setUser(null)}
+            className="w-full flex items-center gap-3 px-3 py-2.5 hover:bg-rose-500/10 text-slate-400 hover:text-rose-400 rounded-lg transition-colors text-sm font-medium"
+          >
+            <LogOut size={18} />
+            <span>Sign Out</span>
+          </button>
+        </div>
       </aside>
 
       {/* Main Content Area */}
@@ -146,12 +143,12 @@ function App() {
             <h2 className="font-semibold text-slate-800 text-sm">Student Service Desk <span className="font-normal text-slate-400 ml-1">· MIT World Peace University</span></h2>
           </div>
           <div className="flex items-center gap-2">
-            <div className="flex items-center gap-2 text-right mr-2 hidden sm:block">
-              <p className="text-sm font-semibold text-slate-800 leading-none">{userName}</p>
+            <div className="text-right mr-2 hidden sm:block">
+              <p className="text-sm font-semibold text-slate-800 leading-none">{user}</p>
               <p className="text-[11px] text-slate-500">Student</p>
             </div>
             <div className="w-8 h-8 rounded-full bg-blue-600 flex items-center justify-center text-white text-xs font-bold shrink-0">
-              {userName.substring(0, 2).toUpperCase()}
+              {user.substring(0, 2).toUpperCase()}
             </div>
           </div>
         </header>
@@ -159,22 +156,18 @@ function App() {
         {/* View Router */}
         <div className="flex-1 overflow-y-auto w-full relative">
           
-          {/* VIEW 1: Calculator */}
           {activeView === 'calculator' && (
             <div className="max-w-5xl mx-auto p-8">
               <AttendanceCalculator onSelectTab={(tab) => setActiveView(tab === 'ai-assistant' ? 'chat' : tab)} />
             </div>
           )}
 
-          {/* VIEW 2: Chat Interface */}
           {activeView === 'chat' && (
             <div className="flex flex-col h-full">
-              
-              {/* Empty State Welcome Screen */}
               {messages.length === 0 ? (
                 <div className="flex-1 flex flex-col items-center justify-center p-6 pb-32 animate-in fade-in duration-500">
                   <h1 className="text-[32px] sm:text-[40px] font-medium text-slate-800 tracking-tight mb-2 text-center">
-                    {getGreeting()}, {userName}
+                    {getGreeting()}, {user}
                   </h1>
                   <p className="text-slate-500 mb-12 text-center text-lg">
                     How can CampusAssist help you today?
@@ -199,7 +192,6 @@ function App() {
                   </div>
                 </div>
               ) : (
-                /* Active Chat Messages */
                 <div className="flex-1 overflow-y-auto px-4 md:px-12 pt-8 pb-36">
                   <div className="max-w-3xl mx-auto space-y-8">
                     {messages.map((msg, index) => (
@@ -227,7 +219,7 @@ function App() {
 
                           {msg.sources && msg.sources.length > 0 && (
                             <div className="mt-5 pt-4 border-t border-slate-100">
-                              <h4 className="text-[11px] font-bold text-slate-400 mb-2 uppercase tracking-wider flex items-center gap-1.5">
+                              <h4 className="text-[11px] font-bold text-slate-400 mb-3 uppercase tracking-wider flex items-center gap-1.5">
                                 <BookOpen size={12} /> Sources
                               </h4>
                               <div className="flex flex-wrap gap-2">
@@ -266,7 +258,7 @@ function App() {
           )}
         </div>
 
-        {/* Input Area (Only visible in Chat View) */}
+        {/* Input Area */}
         {activeView === 'chat' && (
           <div className="absolute bottom-0 w-full bg-gradient-to-t from-white via-white to-transparent pt-10 pb-6 px-4 md:px-12">
             <div className="max-w-3xl mx-auto relative">
@@ -294,45 +286,6 @@ function App() {
           </div>
         )}
       </main>
-
-      {/* Attendance Calculator Modal */}
-      {showCalculator && (
-        <div className="absolute inset-0 bg-slate-900/40 backdrop-blur-sm z-50 flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl shadow-2xl w-full max-w-md overflow-hidden border border-slate-200">
-            <div className="bg-slate-50 border-b border-slate-200 p-4 flex justify-between items-center">
-              <h3 className="font-bold text-slate-800 flex items-center gap-2">
-                <Calculator size={18} className="text-blue-600"/> Attendance Risk Calculator
-              </h3>
-              <button onClick={() => {setShowCalculator(false); setAttResult(null);}} className="text-slate-400 hover:text-slate-600">
-                <XCircle size={20} />
-              </button>
-            </div>
-            
-            <div className="p-6">
-              <form onSubmit={calculateAttendance} className="space-y-4">
-                <div>
-                  <label className="block text-xs font-semibold text-slate-500 uppercase tracking-wider mb-1">Classes Conducted</label>
-                  <input type="number" required value={attConducted} onChange={e => setAttConducted(e.target.value)} className="w-full border border-slate-300 rounded-lg p-2.5 focus:ring-2 focus:ring-blue-500 focus:outline-none" />
-                </div>
-                <div>
-                  <label className="block text-xs font-semibold text-slate-500 uppercase tracking-wider mb-1">Classes Attended</label>
-                  <input type="number" required value={attAttended} onChange={e => setAttAttended(e.target.value)} className="w-full border border-slate-300 rounded-lg p-2.5 focus:ring-2 focus:ring-blue-500 focus:outline-none" />
-                </div>
-                <button type="submit" className="w-full bg-blue-600 text-white font-medium rounded-lg p-2.5 hover:bg-blue-700 transition-colors">
-                  Calculate Risk
-                </button>
-              </form>
-
-              {attResult && (
-                <div className={`mt-6 p-4 rounded-xl border ${attResult.status === 'Safe' ? 'bg-emerald-50 border-emerald-200 text-emerald-800' : 'bg-rose-50 border-rose-200 text-rose-800'}`}>
-                  <div className="text-3xl font-bold mb-1">{attResult.current_percentage}%</div>
-                  <div className="text-sm font-medium">{attResult.action_required}</div>
-                </div>
-              )}
-            </div>
-          </div>
-        </div>
-      )}
 
     </div>
   );
