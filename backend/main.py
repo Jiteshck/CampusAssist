@@ -1,8 +1,10 @@
 import math
+import psycopg
 from fastapi import FastAPI, HTTPException
 from fastapi.concurrency import run_in_threadpool
 from fastapi.middleware.cors import CORSMiddleware
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, EmailStr, Field
+from passlib.context import CryptContext
 
 from .config import get_settings
 from .embeddings import embed_texts
@@ -108,3 +110,54 @@ def calculate_attendance(req: AttendanceRequest):
             status="Critical",
             action_required=f"You must attend the next {required} consecutive classes to reach 75%."
         )
+
+password_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
+
+class UserSignup(BaseModel):
+    name: str
+    email: EmailStr
+    password: str
+
+class UserLogin(BaseModel):
+    email: EmailStr
+    password: str
+
+@app.post("/auth/signup")
+async def signup(user: UserSignup):
+    hashed_password = password_context.hash(user.password)
+    try:
+        with psycopg.connect(settings.supabase_db_url) as conn:
+            with conn.cursor() as cur:
+                # Check if email exists
+                cur.execute("SELECT id FROM users WHERE email = %s", (user.email,))
+                if cur.fetchone():
+                    raise HTTPException(status_code=400, detail="Email already registered.")
+                
+                # Insert new user
+                cur.execute(
+                    "INSERT INTO users (name, email, password_hash) VALUES (%s, %s, %s) RETURNING name, email",
+                    (user.name, user.email, hashed_password)
+                )
+                db_user = cur.fetchone()
+                conn.commit()
+                return {"message": "User created successfully", "name": db_user[0], "email": db_user[1]}
+    except Exception as exc:
+        if isinstance(exc, HTTPException):
+            raise exc
+        raise HTTPException(status_code=500, detail=str(exc))
+
+@app.post("/auth/login")
+async def login(user: UserLogin):
+    try:
+        with psycopg.connect(settings.supabase_db_url) as conn:
+            with conn.cursor() as cur:
+                cur.execute("SELECT name, email, password_hash FROM users WHERE email = %s", (user.email,))
+                row = cur.fetchone()
+                if not row or not password_context.verify(user.password, row[2]):
+                    raise HTTPException(status_code=401, detail="Invalid email or password.")
+                
+                return {"message": "Login successful", "name": row[0], "email": row[1]}
+    except Exception as exc:
+        if isinstance(exc, HTTPException):
+            raise exc
+        raise HTTPException(status_code=500, detail=str(exc))
