@@ -245,8 +245,9 @@ function AuthContent({ onLoginSuccess }) {
 }
 
 export function AuthPage({ onLoginSuccess }) {
+  const googleClientId = import.meta.env.VITE_GOOGLE_CLIENT_ID;
   return (
-    <GoogleOAuthProvider clientId="985377280951-elc5s7q0vtuo3pul791qff2cvnibjm5j.apps.googleusercontent.com">
+    <GoogleOAuthProvider clientId={googleClientId}>
       <AuthContent onLoginSuccess={onLoginSuccess} />
     </GoogleOAuthProvider>
   );
