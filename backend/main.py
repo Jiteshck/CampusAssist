@@ -1,3 +1,4 @@
+import math
 from fastapi import FastAPI, HTTPException
 from fastapi.concurrency import run_in_threadpool
 from fastapi.middleware.cors import CORSMiddleware
@@ -71,3 +72,39 @@ async def chat(request: SearchRequest) -> dict:
         }
     except Exception as exc:
         raise HTTPException(status_code=500, detail="Chat service encountered an error.") from exc
+
+class AttendanceRequest(BaseModel):
+    conducted: int
+    attended: int
+
+class AttendanceResponse(BaseModel):
+    current_percentage: float
+    status: str
+    action_required: str
+
+@app.post("/tools/attendance", response_model=AttendanceResponse)
+def calculate_attendance(req: AttendanceRequest):
+    if req.conducted <= 0 or req.attended > req.conducted or req.attended < 0:
+        raise HTTPException(status_code=400, detail="Invalid attendance numbers provided.")
+
+    current = (req.attended / req.conducted) * 100
+    target = 75.0
+
+    if current >= target:
+        # Calculate how many classes can be safely missed
+        # Formula: attended / (conducted + missed) = 0.80
+        safe_to_miss = math.floor((req.attended / 0.80) - req.conducted)
+        return AttendanceResponse(
+            current_percentage=round(current, 2),
+            status="Safe",
+            action_required=f"You can safely miss {safe_to_miss} consecutive classes and stay at or above 75%."
+        )
+    else:
+        # Calculate how many consecutive classes must be attended
+        # Formula: (attended + required) / (conducted + required) = 0.80
+        required = math.ceil((0.80 * req.conducted - req.attended) / 0.20)
+        return AttendanceResponse(
+            current_percentage=round(current, 2),
+            status="Critical",
+            action_required=f"You must attend the next {required} consecutive classes to reach 75%."
+        )
