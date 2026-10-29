@@ -5,6 +5,10 @@ import { AttendanceCalculator } from './pages/AttendanceCalculator';
 import { AuthPage } from './components/layout/AuthPage';
 import { AdminBoard } from './pages/AdminBoard';
 
+const API_BASE = (
+  import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:8000'
+).replace(/\/$/, '');
+
 function App() {
   // Authentication State
   const [user, setUser] = useState(() => {
@@ -58,7 +62,7 @@ function App() {
     setIsLoading(true);
 
     try {
-      const response = await fetch('http://127.0.0.1:8000/chat', {
+      const response = await fetch('${API_BASE}/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ query: queryText, limit: 5 })

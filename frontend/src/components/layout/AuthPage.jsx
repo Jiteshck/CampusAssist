@@ -2,6 +2,10 @@ import React, { useState, useEffect } from 'react';
 import { GraduationCap, ArrowRight, Lock, Mail, User, ShieldCheck, CheckCircle2, KeyRound } from 'lucide-react';
 import { GoogleOAuthProvider, GoogleLogin } from '@react-oauth/google';
 
+const API_BASE = (
+  import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:8000'
+).replace(/\/$/, '');
+
 function AuthContent({ onLoginSuccess }) {
   const [isLogin, setIsLogin] = useState(true);
   const [step, setStep] = useState('form');
@@ -13,6 +17,7 @@ function AuthContent({ onLoginSuccess }) {
   const [error, setError] = useState('');
   const [isLoading, setIsLoading] = useState(false);
 
+
   const handleSubmit = async (e) => {
     e.preventDefault();
     setError('');
@@ -20,7 +25,7 @@ function AuthContent({ onLoginSuccess }) {
 
     try {
       if (!isLogin && step === 'form') {
-        const res = await fetch('http://127.0.0.1:8000/auth/signup', {
+        const res = await fetch('${API_BASE}/auth/signup', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ name, email, password })
@@ -34,7 +39,7 @@ function AuthContent({ onLoginSuccess }) {
       }
 
       if (!isLogin && step === 'verify') {
-        const res = await fetch('http://127.0.0.1:8000/auth/verify-otp', {
+        const res = await fetch('${API_BASE}/auth/verify-otp', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ email, otp })
@@ -46,7 +51,7 @@ function AuthContent({ onLoginSuccess }) {
         return;
       }
 
-      const res = await fetch('http://127.0.0.1:8000/auth/login', {
+      const res = await fetch('${API_BASE}/auth/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email, password })
@@ -63,7 +68,7 @@ function AuthContent({ onLoginSuccess }) {
 
   const handleGoogleSuccess = async (credentialResponse) => {
     try {
-      const res = await fetch('http://127.0.0.1:8000/auth/google', {
+      const res = await fetch('${API_BASE}/auth/google', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ token: credentialResponse.credential })
