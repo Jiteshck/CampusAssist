@@ -42,7 +42,7 @@ function AuthContent({ onLoginSuccess }) {
         const data = await res.json();
         if (!res.ok) throw new Error(data.detail || 'Verification failed');
 
-        onLoginSuccess(data.name);
+        onLoginSuccess({ name: data.name, email: data.email });
         return;
       }
 
@@ -54,7 +54,7 @@ function AuthContent({ onLoginSuccess }) {
       const data = await res.json();
       if (!res.ok) throw new Error(data.detail || 'Invalid credentials');
 
-      onLoginSuccess(data.name);
+      onLoginSuccess({ name: data.name, email: data.email });
     } catch (err) {
       setError(err.message);
       setIsLoading(false);
@@ -70,7 +70,7 @@ function AuthContent({ onLoginSuccess }) {
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data.detail || 'Google authentication failed');
-      onLoginSuccess(data.name);
+      onLoginSuccess({ name: data.name, email: data.email });
     } catch (err) {
       setError(err.message);
     }

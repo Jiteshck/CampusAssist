@@ -1,12 +1,16 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Send, User, GraduationCap, BookOpen, Loader2, Menu, X, MessageSquare, Calculator, FileCheck, ArrowRight, LogOut } from 'lucide-react';
+import { Send, GraduationCap, BookOpen, Loader2, Menu, X, MessageSquare, Calculator, ArrowRight, LogOut } from 'lucide-react';
 import ReactMarkdown from 'react-markdown';
 import { AttendanceCalculator } from './pages/AttendanceCalculator';
 import { AuthPage } from './components/layout/AuthPage';
+import { AdminBoard } from './pages/AdminBoard';
 
 function App() {
   // Authentication State
-  const [user, setUser] = useState(null); // null means not logged in
+  const [user, setUser] = useState(() => {
+    try { return JSON.parse(localStorage.getItem('campusassist_user') || 'null'); }
+    catch { return null; }
+  }); // Persist the signed-in display profile across page reloads
 
   // Navigation & User State
   const [activeView, setActiveView] = useState('chat'); 
@@ -19,7 +23,6 @@ function App() {
   const messagesEndRef = useRef(null);
 
   // Tool State
-  const [showCalculator, setShowCalculator] = useState(false);
 
   const scrollToBottom = () => {
     messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
@@ -30,6 +33,15 @@ function App() {
       scrollToBottom();
     }
   }, [messages, activeView, isLoading]);
+
+  const handleLogout = () => {
+    localStorage.removeItem('campusassist_user');
+    setUser(null);
+    setMessages([]);
+    setInput('');
+    setActiveView('chat');
+    setSidebarOpen(true);
+  };
 
   const getGreeting = () => {
     const hour = new Date().getHours();
@@ -75,9 +87,15 @@ function App() {
     { category: 'CAMPUS SERVICES', text: 'What is the exact procedure to get a bonafide certificate?' }
   ];
 
+  // Separate staff-only knowledge-base management page at /admin.
+  if (window.location.pathname === '/admin') return <AdminBoard />;
+
   // If user is not authenticated, render the AuthPage
   if (!user) {
-    return <AuthPage onLoginSuccess={(name) => setUser(name)} />;
+    return <AuthPage onLoginSuccess={(userData) => {
+      localStorage.setItem('campusassist_user', JSON.stringify(userData));
+      setUser(userData);
+    }} />;
   }
 
   return (
@@ -113,22 +131,8 @@ function App() {
             <span className="font-medium text-sm">Attendance Calculator</span>
           </button>
 
-          <button className="w-full flex items-center gap-3 px-3 py-2.5 hover:bg-slate-800 rounded-lg transition-colors opacity-50 cursor-not-allowed text-slate-400 border border-transparent">
-            <FileCheck size={18} />
-            <span className="font-medium text-sm">Eligibility Checker</span>
-          </button>
         </nav>
 
-        {/* Logout button at bottom of sidebar */}
-        <div className="p-3 border-t border-slate-800">
-          <button 
-            onClick={() => setUser(null)}
-            className="w-full flex items-center gap-3 px-3 py-2.5 hover:bg-rose-500/10 text-slate-400 hover:text-rose-400 rounded-lg transition-colors text-sm font-medium"
-          >
-            <LogOut size={18} />
-            <span>Sign Out</span>
-          </button>
-        </div>
       </aside>
 
       {/* Main Content Area */}
@@ -144,12 +148,20 @@ function App() {
           </div>
           <div className="flex items-center gap-2">
             <div className="text-right mr-2 hidden sm:block">
-              <p className="text-sm font-semibold text-slate-800 leading-none">{user}</p>
+              <p className="text-sm font-semibold text-slate-800 leading-none">{user.name}</p>
               <p className="text-[11px] text-slate-500">Student</p>
             </div>
             <div className="w-8 h-8 rounded-full bg-blue-600 flex items-center justify-center text-white text-xs font-bold shrink-0">
-              {user.substring(0, 2).toUpperCase()}
+              {(user.name || user.email).substring(0, 2).toUpperCase()}
             </div>
+            <button
+              onClick={handleLogout}
+              title="Log out of CampusAssist"
+              className="ml-2 inline-flex items-center gap-2 rounded-lg border border-slate-200 px-3 py-2 text-sm font-medium text-slate-600 hover:border-rose-200 hover:bg-rose-50 hover:text-rose-600 transition-colors"
+            >
+              <LogOut size={16} />
+              <span className="hidden sm:inline">Logout</span>
+            </button>
           </div>
         </header>
 
@@ -158,7 +170,7 @@ function App() {
           
           {activeView === 'calculator' && (
             <div className="max-w-5xl mx-auto p-8">
-              <AttendanceCalculator onSelectTab={(tab) => setActiveView(tab === 'ai-assistant' ? 'chat' : tab)} />
+              <AttendanceCalculator studentEmail={user.email} studentName={user.name} onSelectTab={(tab) => setActiveView(tab === 'ai-assistant' ? 'chat' : tab)} />
             </div>
           )}
 
@@ -167,7 +179,7 @@ function App() {
               {messages.length === 0 ? (
                 <div className="flex-1 flex flex-col items-center justify-center p-6 pb-32 animate-in fade-in duration-500">
                   <h1 className="text-[32px] sm:text-[40px] font-medium text-slate-800 tracking-tight mb-2 text-center">
-                    {getGreeting()}, {user}
+                    {getGreeting()}, {user.name}
                   </h1>
                   <p className="text-slate-500 mb-12 text-center text-lg">
                     How can CampusAssist help you today?

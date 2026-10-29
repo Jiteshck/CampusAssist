@@ -275,3 +275,37 @@ The current MVP covers:
 1. Validate retrieval quality across different document categories
 2. Test citation accuracy and answer grounding
 3. Expand test coverage for deterministic academic calculation tools
+## Timetable-based attendance tracker
+
+The attendance calculator now supports a recurring Monday-Friday timetable, per-lecture daily attendance marking, automatic absent records for lectures left unmarked, an 80% cumulative attendance dashboard, and weekday email reminders while attendance is below 80%.
+
+### Setup
+
+1. In the Supabase SQL Editor, run `database/migrations/002_timetable_attendance.sql` after the existing `user_table.sql` migration.
+2. Install backend dependencies from the project root: `pip install -r requirements.txt` (this includes APScheduler).
+3. Ensure `SUPABASE_DB_URL` and `BREVO_API_KEY` are configured in the backend environment. Brevo must be configured with a valid sender email.
+4. Start the backend as a single worker with `uvicorn backend.main:app --reload` from the project root. The scheduler finalizes attendance at 11:59 PM India time, Monday-Friday.
+5. Start the frontend with `npm install` and `npm run dev` from `frontend/`. Optionally set `VITE_API_BASE_URL` in `frontend/.env` to the backend URL; the default is `http://127.0.0.1:8000`.
+6. Log in, open Attendance Tracker, add one timetable row per lecture, and save. On each weekday, mark each scheduled lecture Present or Absent. Any lecture not marked by 11:59 PM is auto-recorded as Absent. If cumulative attendance is below 80%, the service emails a reminder on weekdays.
+
+### Operational limitations and security note
+
+- The in-process APScheduler is intended for local/single-worker use. In a multi-worker or serverless deployment, run the finalizer as a separate single scheduled worker/cron job to avoid duplicate execution and ensure it runs when the web app is idle.
+- The current project does not yet issue authenticated sessions or tokens. The attendance endpoints currently identify a student by email in the URL; this is suitable only for a local prototype and is **not secure for public deployment** because a caller could impersonate another email. Add server-verified authentication/authorization before deploying this feature publicly.
+- The scheduler must be running at 11:59 PM for same-day auto-finalization. If the backend is offline at that time, missed classes may not be finalized automatically.
+- Emails are sent using the existing Brevo configuration. Delivery depends on valid API credentials, sender verification, and provider availability.
+
+
+## Admin document dashboard (RAG ingestion)
+
+A simple staff-facing dashboard is available at `http://localhost:5173/admin`. It allows a non-technical administrator to upload an approved PDF and run the complete ingestion flow: PDF text extraction, OCR fallback for scanned pages, page-aware chunking, embedding generation, and upserting chunks into Supabase pgvector.
+
+### Configure admin access
+
+1. In the backend root `.env`, set `CAMPUSASSIST_ADMIN_KEY` to a long, unique secret. Do not put this value in a `VITE_` variable or commit it to source control. Example: generate a secret with `python -c "import secrets; print(secrets.token_urlsafe(32))"`.
+2. Install backend dependencies, including `python-multipart`: `pip install -r requirements.txt`.
+3. Make sure the Supabase `document_chunks` migration has been applied and the backend has database and embedding-model access.
+4. Start the backend with `uvicorn backend.main:app --reload` from the repository root. Start the frontend with `cd frontend && npm install && npm run dev`.
+5. Open `http://localhost:5173/admin` and enter the admin key. Upload PDFs up to 25 MB.
+
+The admin key is stored only in the current browser tab's `sessionStorage` and can be cleared with Sign out. The API checks the key server-side on each admin request. This is a lightweight shared-key admin gate intended for a local prototype; for public deployment, replace it with proper role-based authentication, audit logs, background jobs, and private document storage. OCR on scanned PDFs requires Tesseract to be installed on the backend machine.

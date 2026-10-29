@@ -1,5 +1,6 @@
 from functools import lru_cache
 
+from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -13,6 +14,7 @@ class Settings(BaseSettings):
     google_client_id: str
     gemini_api_key: str | None = None
     gemini_model: str = "gemini-2.5-flash"
+    admin_api_key: str | None = Field(default=None, validation_alias="CAMPUSASSIST_ADMIN_KEY")
    
 
     @property
