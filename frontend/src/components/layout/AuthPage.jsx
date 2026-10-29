@@ -25,7 +25,7 @@ function AuthContent({ onLoginSuccess }) {
 
     try {
       if (!isLogin && step === 'form') {
-        const res = await fetch('${API_BASE}/auth/signup', {
+        const res = await fetch(`${API_BASE}/auth/signup`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ name, email, password })
@@ -39,7 +39,7 @@ function AuthContent({ onLoginSuccess }) {
       }
 
       if (!isLogin && step === 'verify') {
-        const res = await fetch('${API_BASE}/auth/verify-otp', {
+        const res = await fetch(`${API_BASE}/auth/verify-otp`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ email, otp })
@@ -51,7 +51,7 @@ function AuthContent({ onLoginSuccess }) {
         return;
       }
 
-      const res = await fetch('${API_BASE}/auth/login', {
+      const res = await fetch(`${API_BASE}/auth/login`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email, password })
@@ -68,7 +68,7 @@ function AuthContent({ onLoginSuccess }) {
 
   const handleGoogleSuccess = async (credentialResponse) => {
     try {
-      const res = await fetch('${API_BASE}/auth/google', {
+      const res = await fetch(`${API_BASE}/auth/google`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ token: credentialResponse.credential })
