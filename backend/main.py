@@ -470,7 +470,7 @@ attendance_scheduler = BackgroundScheduler(timezone=ATTENDANCE_TZ)
 @app.on_event("startup")
 def start_attendance_scheduler():
     # Single-process deployment only. For multi-worker production, run this job as a separate worker/cron.
-    if not attendance_scheduler.running:
+    if not attendance_scheduler.running:  #auto email for less then 80
         attendance_scheduler.add_job(finalize_daily_attendance, CronTrigger(day_of_week="mon-fri", hour=23, minute=59, timezone=ATTENDANCE_TZ),
                                      id="daily_attendance_finalizer", replace_existing=True, misfire_grace_time=3600)
         attendance_scheduler.start()
